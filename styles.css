@@ -43,6 +43,18 @@ button { font-size: 1rem; padding: 12px 16px; border-radius: 8px; cursor: pointe
 }
 .card-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; }
 .card h2 { font-size: 1rem; margin: 0; }
+/* Title lives in the card image; keep it in the DOM for screen readers
+   without showing it twice. */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+/* Sanity flag for extreme discounts (>= 90%): the list price may be
+   inflated, so warn visibly instead of hiding the number. */
+.flag-extreme {
+  margin: 0; background: #fef3c7; border: 1px solid #d97706; color: #92400e;
+  font-size: .85rem; font-weight: 600; padding: 8px 10px; border-radius: 8px;
+}
 .meta { font-size: .85rem; color: #666; margin: 0; }
 .price-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .price { font-size: 1.25rem; font-weight: 800; color: #c81e1e; }

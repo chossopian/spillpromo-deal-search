@@ -60,6 +60,16 @@
     return list;
   }
 
+  // A discount of 90% or more is extreme enough to deserve a visible
+  // sanity flag on the card: the list price may be inflated, so the
+  // user is warned to check the real price in the store. The numbers
+  // themselves are never altered.
+  var EXTREME_DISCOUNT_THRESHOLD = 90;
+  function isExtremeDiscount(deal) {
+    var n = Number(deal && deal.discount_percentage);
+    return isFinite(n) && n >= EXTREME_DISCOUNT_THRESHOLD;
+  }
+
   function formatRupiah(n) {
     if (n === null || n === undefined || n === "") return "-";
     var v = Number(n);
@@ -73,7 +83,9 @@
 
   var api = { matchesQuery: matchesQuery, matchesBudget: matchesBudget,
     filterDeals: filterDeals, sortDeals: sortDeals,
-    formatRupiah: formatRupiah, dealLink: dealLink };
+    formatRupiah: formatRupiah, dealLink: dealLink,
+    isExtremeDiscount: isExtremeDiscount,
+    EXTREME_DISCOUNT_THRESHOLD: EXTREME_DISCOUNT_THRESHOLD };
 
   if (typeof module !== "undefined" && module.exports) {
     module.exports = api;

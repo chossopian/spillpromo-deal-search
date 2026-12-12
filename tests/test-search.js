@@ -115,4 +115,22 @@ test("links: deal link uses the /go/ short_id", () => {
   assert.strictEqual(S.dealLink(deals[0]), "https://spillpromo.id/go/" + deals[0].short_id);
 });
 
+// 6. Extreme-discount sanity flag (v2, feedback @ruizhe).
+test("flag: discount >= 90% is extreme, below is not", () => {
+  assert.strictEqual(S.isExtremeDiscount({ discount_percentage: 96 }), true);
+  assert.strictEqual(S.isExtremeDiscount({ discount_percentage: 90 }), true);
+  assert.strictEqual(S.isExtremeDiscount({ discount_percentage: 89 }), false);
+  assert.strictEqual(S.isExtremeDiscount({ discount_percentage: null }), false);
+  assert.strictEqual(S.isExtremeDiscount({}), false);
+});
+
+test("flag: the real -96% sunscreen deal is flagged, prices untouched", () => {
+  const d = deals.find((x) => x.short_id === "ed032ff6");
+  assert.ok(d, "ed032ff6 missing from snapshot");
+  assert.strictEqual(S.isExtremeDiscount(d), true);
+  assert.strictEqual(d.original_price, 288000);
+  assert.strictEqual(d.discount_price, 12000);
+  assert.strictEqual(d.discount_percentage, 96);
+});
+
 console.log(`\n${passed} tests passed, ${process.exitCode ? "SOME FAILED" : "all green"}.`);

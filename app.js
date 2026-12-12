@@ -43,22 +43,30 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  /* The image is the rendered SpillPromo deal card, which already
+     contains the shop name, title, prices and discount badge baked
+     into the picture. The HTML below it must NOT repeat them (v1 did,
+     and testers read it as duplicate rendering). Only facts the image
+     does not carry are shown as text: the category, an extreme-
+     discount sanity flag when it applies, and the buy button. The
+     title stays in the DOM as a visually-hidden heading and as the
+     image alt text, so screen readers still get it. Prices and
+     discount numbers are never altered. */
+  var PLACEHOLDER = "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22600%22><rect width=%22600%22 height=%22600%22 fill=%22%23f3e8dc%22/><text x=%22300%22 y=%22300%22 font-size=%2224%22 text-anchor=%22middle%22 fill=%22%23666%22>SpillPromo</text></svg>";
   function cardHtml(d) {
     var img = d.image_url
-      ? '<img src="' + esc(d.image_url) + '" alt="" loading="lazy" onerror="this.src=\'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22600%22><rect width=%22600%22 height=%22600%22 fill=%22%23f3e8dc%22/><text x=%22300%22 y=%22300%22 font-size=%2224%22 text-anchor=%22middle%22 fill=%22%23666%22>SpillPromo</text></svg>\';">'
-      : '<img src="data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22600%22><rect width=%22600%22 height=%22600%22 fill=%22%23f3e8dc%22/><text x=%22300%22 y=%22300%22 font-size=%2224%22 text-anchor=%22middle%22 fill=%22%23666%22>SpillPromo</text></svg>" alt="">';
+      ? '<img src="' + esc(d.image_url) + '" alt="' + esc(d.title) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER + '\';">'
+      : '<img src="' + PLACEHOLDER + '" alt="' + esc(d.title) + '">';
     var cat = d.category && d.category.name ? esc(d.category.name) : "Promo";
-    var shop = d.shop_name ? " &middot; " + esc(d.shop_name) : "";
-    var pct = (d.discount_percentage !== null && d.discount_percentage !== undefined)
-      ? '<span class="off">-' + esc(d.discount_percentage) + '%</span>' : "";
+    var flag = S.isExtremeDiscount(d)
+      ? '<p class="flag-extreme">Diskon ekstrem -' + esc(d.discount_percentage) +
+        '% &mdash; cek harga asli di toko sebelum beli.</p>'
+      : "";
     return '<article class="card">' + img +
       '<div class="card-body">' +
-      "<h2>" + esc(d.title) + "</h2>" +
-      '<p class="meta">' + esc(d.platform || "") + " &middot; " + cat + shop + "</p>" +
-      '<div class="price-row">' +
-      '<span class="price">' + esc(S.formatRupiah(d.discount_price)) + "</span>" +
-      '<span class="was">' + esc(S.formatRupiah(d.original_price)) + "</span>" + pct +
-      "</div>" +
+      '<h2 class="visually-hidden">' + esc(d.title) + "</h2>" +
+      '<p class="meta">' + cat + "</p>" +
+      flag +
       '<a class="buy" href="' + esc(S.dealLink(d)) + '" target="_blank" rel="noopener">Lihat Deal</a>' +
       "</div></article>";
   }

@@ -1,8 +1,18 @@
 # Cari Deal SpillPromo — Web Pencari Deal (Merry Shipmas 2026, Open Build)
 
 Web publik sederhana: ketik nama produk dan budget maksimal, langsung ketemu
-deal SpillPromo yang masih aktif, lengkap dengan harga coret, harga diskon,
-persen diskon, dan link beli `/go`. Tanpa login, mobile-first.
+deal SpillPromo yang masih aktif, lengkap dengan kartu deal bergambar
+(judul + harga sudah di dalam gambar), label peringatan untuk diskon ekstrem,
+dan link beli `/go`. Tanpa login, mobile-first.
+
+## v2 — 12 Des 2026 (dari feedback tester pertama @ruizhe)
+
+- **What changed:** kartu deal tidak lagi mengulang judul dan harga sebagai
+  teks di bawah gambar, dan diskon >= 90% kini tampil dengan label
+  peringatan "Diskon ekstrem, cek harga asli di toko".
+- **Why it is better:** hasil tidak lagi terlihat dobel, dan diskon yang
+  kelihatan terlalu bagus langsung dapat konteks jujur tanpa angka aslinya
+  diubah.
 
 ## Jalankan demo lokal (satu perintah)
 
@@ -38,12 +48,12 @@ node tests/test-search.js
 
 ## Deploy ke Dokploy (cari.spillpromo.id)
 
-Repo ini **harus publik** dengan nama `spillpromo-deal-search` di akun
-`chossopian` (rencana URL: `https://github.com/chossopian/spillpromo-deal-search`)
-— diperlukan Dokploy + bukti progres buat juri Merry Shipmas. **Status 12 Des
-2026 malam: repo belum dibuat**, karena token GitHub Wowo cakupannya hanya
-repo `spillpromo` (membuat repo baru ditolak 403). Cos yang membuat repo
-kosongnya di web GitHub, lalu Wowo push begitu akses push tersedia.
+Repo ini **publik** dengan nama `spillpromo-deal-search` di akun
+`chossopian` (`https://github.com/chossopian/spillpromo-deal-search`)
+— diperlukan Dokploy + bukti progres buat juri Merry Shipmas.
+**Status 12 Des 2026 malam: repo sudah dibuat Cos, v1 sudah di-push dan
+sudah live di `https://cari.spillpromo.id`** (deploy key baru + push
+berhasil 22:22 WIB; Cos klik deploy di Dokploy).
 
 Jenis aplikasi: **static** (HTML + JS + JSON). Tidak ada build step, tidak
 ada env yang dibutuhkan, tidak ada kredensial di repo.
@@ -96,7 +106,7 @@ Mengaktifkan refresh harian (cron) adalah keputusan Cos.
 | `data/deals.json` | Snapshot 50 deal asli + `fetched_at` |
 | `scripts/fetch-deals.py` | Perbarui snapshot (tanpa kredensial di file) |
 | `scripts/refresh-snapshot.sh` | Rencana refresh harian (manual, tanpa cron, tanpa auto-push) |
-| `tests/test-search.js` | 14 tes offline |
+| `tests/test-search.js` | 16 tes offline (termasuk 2 tes label diskon ekstrem) |
 | `Dockerfile` | Deploy Dokploy: nginx:alpine, port 80, tanpa build step |
 | `run.sh` | Demo lokal satu perintah |
 | `LOG.md` | Log kosong: launch link, perubahan, feedback, pelajaran |
@@ -120,13 +130,11 @@ dengan endpoint counter resmi dan ubah flagnya.
 
 ## Yang belum terverifikasi
 
-- Tampilan di browser HP beneran (baru dicek lewat kode + tes logika; belum
-  dibuka di Chrome/Safari HP).
 - Perilaku saat gambar deal lambat/gagal dimuat (fallback placeholder ada di
-  kode, belum diuji di browser).
-- Deploy ke URL publik (dokumen deploy sudah siap di README; repo GitHub
-  publik `chossopian/spillpromo-deal-search` masih menunggu dibuat Cos —
-  token GitHub Wowo cakupannya hanya repo `spillpromo`, jadi tidak bisa
-  membuat repo baru. Begitu repo ada + akses push beres, tinggal push dan
-  Cos klik deploy di Dokploy).
-- Gerbang Feedback 2/2/1 (butuh link publik live + builder lain).
+  kode, belum diuji di browser; di headless Chrome gambar eksternal tidak
+  ke-load sehingga yang terlihat hanya placeholder — di browser HP asli
+  gambar ke-load normal, sesuai laporan tester @ruizhe).
+- Gerbang Feedback 2/2/1: diberikan 2/2 (ApplyTrack, Quote Checker),
+  diterima 1/2 (@ruizhe) per 12 Des 22:56 WIB; v2 ini adalah 1 perubahan
+  yang di-link ke catatan @ruizhe (tombol "Publish linked version" di
+  Inbox aplikasi Merry Shipmas).
