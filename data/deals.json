@@ -1,536 +1,158 @@
 {
   "source": "https://spillpromo.id/api/deals",
-  "fetched_at": "2026-12-17T00:45:40.938474+00:00",
-  "fetched_at_wib": "2026-12-17T00:45:40.938506+00:00",
+  "fetched_at": "2026-12-18T00:45:41.350027+00:00",
+  "fetched_at_wib": "2026-12-18T00:45:41.350058+00:00",
   "count": 50,
   "note": "Snapshot deal asli SpillPromo. Bukan feed live.",
   "deals": [
     {
-      "short_id": "75339a7d",
-      "slug": "jual-dodostores-tas-traveling-super-jumbo-tas-lipat-koper-tas-pakaian-mudik-perj-75339a7d",
-      "title": "Jual Dodostores Tas Traveling Super Jumbo Tas Lipat Koper Tas Pakaian Mudik Perjalanan Mudik Unisex Waterprooff",
+      "short_id": "06715a54",
+      "slug": "jual-goto-hanako-sandal-rumah-jelly-wanita-sendal-karet-empuk-anti-slip-06715a54",
+      "title": "Jual Goto Hanako Sandal Rumah Jelly Wanita Sendal Karet Empuk Anti Slip",
       "platform": "shopee",
-      "shop_name": "Produk Dodostores",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 50000,
-      "discount_price": 16000,
-      "discount_percentage": 68,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/75339a7d.jpg?v=1797463892",
-      "published_at": "2026-12-16T23:31:31.899+00:00",
-      "expires_at": "2026-12-23T23:31:31.491+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-dodostores-tas-traveling-super-jumbo-tas-lipat-koper-tas-pakaian-mudik-perj-75339a7d"
-    },
-    {
-      "short_id": "ecbea348",
-      "slug": "isku-mesin-bor-rotary-hammer-26mm-750w-heavy-duty-bor-bobok-beton-tembok-demolit-ecbea348",
-      "title": "ISKU Mesin Bor Rotary Hammer 26mm 750W Heavy Duty Bor Bobok Beton Tembok Demolition Drill",
-      "platform": "shopee",
-      "shop_name": null,
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 1258000,
-      "discount_price": 863500,
-      "discount_percentage": 31,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/63411dd7.jpg?v=1797452452",
-      "published_at": "2026-12-16T20:20:51.912+00:00",
-      "expires_at": "2026-12-23T20:20:06.288+00:00",
-      "promo_url": "https://spillpromo.id/promo/isku-mesin-bor-rotary-hammer-26mm-750w-heavy-duty-bor-bobok-beton-tembok-demolit-ecbea348"
-    },
-    {
-      "short_id": "ec5ccf7d",
-      "slug": "isku-mesin-blower-angin-baterai-cordless-brushless-21v-2-in-1-vacuum-hepa-ec5ccf7d",
-      "title": "ISKU Mesin Blower Angin Baterai Cordless Brushless 21V 2 in 1 Jet Blower Vacuum Penyedot Debu Mobil PC Alat Tiup Daun Kering Kipas Turbo Super Kuat Filter HEPA Cuci Ulang 3 Kecepatan Variable Speed",
-      "platform": "shopee",
-      "shop_name": null,
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 799000,
-      "discount_price": 450500,
-      "discount_percentage": 44,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/c984a0b8.jpg?v=1797450674",
-      "published_at": "2026-12-16T19:51:14.336+00:00",
-      "expires_at": "2026-12-23T19:50:52.319+00:00",
-      "promo_url": "https://spillpromo.id/promo/isku-mesin-blower-angin-baterai-cordless-brushless-21v-2-in-1-vacuum-hepa-ec5ccf7d"
-    },
-    {
-      "short_id": "a84b5cfc",
-      "slug": "bundle-6-momiku-chicken-fat-oil-100ml-minyak-ayam-premium-mpasi-lemak-baik-tingg-a84b5cfc",
-      "title": "BUNDLE 6 Momiku Chicken Fat Oil 100ml | Minyak Ayam Premium MPASI | Lemak Baik Tinggi Omega & Vitamin | 6M+ | No MSG | minyak tambahan MPASI | Bantu Meningkatkan Nafsu Makan Anak",
-      "platform": "shopee",
-      "shop_name": null,
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 360000,
-      "discount_price": 192900,
-      "discount_percentage": 46,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/a84b5cfc.jpg?v=1797450619",
-      "published_at": "2026-12-16T19:50:19.379+00:00",
-      "expires_at": "2026-12-23T19:50:17.612+00:00",
-      "promo_url": "https://spillpromo.id/promo/bundle-6-momiku-chicken-fat-oil-100ml-minyak-ayam-premium-mpasi-lemak-baik-tingg-a84b5cfc"
-    },
-    {
-      "short_id": "94a6e74a",
-      "slug": "jual-imboost-suplemen-daya-tahan-tubuh-peningkat-imun-1-strip-isi-4-tablet-94a6e74a",
-      "title": "Jual Imboost Suplemen Daya Tahan Tubuh Peningkat Imun 1 Strip Isi @4 Tablet",
-      "platform": "shopee",
-      "shop_name": "Toko Online Imboost Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 22593,
-      "discount_price": 12142,
-      "discount_percentage": 46,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/94a6e74a.jpg?v=1797447920",
-      "published_at": "2026-12-16T19:05:20.795+00:00",
-      "expires_at": "2026-12-23T19:04:06.244+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-imboost-suplemen-daya-tahan-tubuh-peningkat-imun-1-strip-isi-4-tablet-94a6e74a"
-    },
-    {
-      "short_id": "9a6558ea",
-      "slug": "jual-fortklass-manuel-celana-pendek-short-pants-pria-9a6558ea",
-      "title": "Jual FortKlass MANUEL Celana Pendek Short Pants Pria",
-      "platform": "shopee",
-      "shop_name": "Toko Online Fortklass",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 369000,
-      "discount_price": 17000,
-      "discount_percentage": 95,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/9a6558ea.jpg?v=1797447916",
-      "published_at": "2026-12-16T19:05:16.232+00:00",
-      "expires_at": "2026-12-23T19:04:06.127+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-fortklass-manuel-celana-pendek-short-pants-pria-9a6558ea"
-    },
-    {
-      "short_id": "22677223",
-      "slug": "jual-cegah-jerawat-bruntusan-hanasui-anti-acne-serum-kempeskan-cegah-jerawat-kur-22677223",
-      "title": "Jual [CEGAH JERAWAT & BRUNTUSAN] HANASUI Anti Acne Serum - Kempeskan & Cegah Jerawat Kurangi Minyak Berlebih Menenangkan Kemerahan Kulit Berjerawat Mencerahkan & Meratakan Warna Kulit Lawan Bakteri",
-      "platform": "shopee",
-      "shop_name": "Toko Online Hanasui Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 39032,
-      "discount_price": 11400,
-      "discount_percentage": 71,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/22677223.jpg?v=1797447911",
-      "published_at": "2026-12-16T19:05:11.468+00:00",
-      "expires_at": "2026-12-23T19:04:05.506+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-cegah-jerawat-bruntusan-hanasui-anti-acne-serum-kempeskan-cegah-jerawat-kur-22677223"
-    },
-    {
-      "short_id": "6893e4bd",
-      "slug": "jual-fortklass-kanvaa-kemeja-polos-pria-lengan-pendek-6893e4bd",
-      "title": "Jual FortKlass Kanvaa Kemeja Polos Pria Lengan Pendek",
-      "platform": "shopee",
-      "shop_name": "Toko Online Fortklass",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 316000,
-      "discount_price": 17000,
-      "discount_percentage": 95,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/6893e4bd.jpg?v=1797447907",
-      "published_at": "2026-12-16T19:05:07.202+00:00",
-      "expires_at": "2026-12-23T19:04:05.49+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-fortklass-kanvaa-kemeja-polos-pria-lengan-pendek-6893e4bd"
-    },
-    {
-      "short_id": "54999add",
-      "slug": "jual-zoya-belva-plain-scarf-kerudung-hijab-segiempat-polos-bahan-soft-polyester-54999add",
-      "title": "Jual Zoya - Belva Plain Scarf - Kerudung Hijab Segiempat Polos - Bahan Soft Polyester",
-      "platform": "shopee",
-      "shop_name": "Toko Online Zoya Official",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 45000,
-      "discount_price": 27350,
-      "discount_percentage": 39,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/54999add.jpg?v=1797447903",
-      "published_at": "2026-12-16T19:05:02.939+00:00",
-      "expires_at": "2026-12-23T19:04:05.389+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-zoya-belva-plain-scarf-kerudung-hijab-segiempat-polos-bahan-soft-polyester-54999add"
-    },
-    {
-      "short_id": "63b3ad55",
-      "slug": "jual-salsa-galaxy-series-makeup-set-eyeshadow-palette-blush-on-dan-highlighter-m-63b3ad55",
-      "title": "Jual SALSA Galaxy Series Makeup Set - Eyeshadow Palette,Blush On dan Highlighter|Makeup Korea|Douyin|Makeup Pemula|Daily Makeup|Seserahan|Pesta|Lamaran|Awet Tahan Lama | Eyeshadows",
-      "platform": "shopee",
-      "shop_name": "Toko Online Salsa Cosmetic Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 45975,
-      "discount_price": 24800,
-      "discount_percentage": 46,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/63b3ad55.jpg?v=1797447898",
-      "published_at": "2026-12-16T19:04:58.246+00:00",
-      "expires_at": "2026-12-23T19:04:05.325+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-salsa-galaxy-series-makeup-set-eyeshadow-palette-blush-on-dan-highlighter-m-63b3ad55"
-    },
-    {
-      "short_id": "01657bb8",
-      "slug": "jual-poppy-fresh-pengusir-kucing-bandel-ampuh-1-liter-free-250-ml-anti-kucing-li-01657bb8",
-      "title": "Jual Poppy Fresh Pengusir Kucing Bandel AMPUH 1 LITER FREE 250 ML Anti Kucing Liar Pipis Sembarangan",
-      "platform": "shopee",
-      "shop_name": "Produk POPPY FRESH INDONESIA",
+      "shop_name": "Toko Online Goto Living Official Store - Produk Resmi Terlengkap & Harga Terbaru Desember 2026",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
       "original_price": null,
-      "discount_price": 12445,
+      "discount_price": 19960,
       "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/01657bb8.jpg?v=1797447889",
-      "published_at": "2026-12-16T19:04:48.957+00:00",
-      "expires_at": "2026-12-23T19:03:55.404+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-poppy-fresh-pengusir-kucing-bandel-ampuh-1-liter-free-250-ml-anti-kucing-li-01657bb8"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/06715a54.jpg?v=1797554254",
+      "published_at": "2026-12-18T00:37:33.87+00:00",
+      "expires_at": "2026-12-25T00:37:32.213+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-goto-hanako-sandal-rumah-jelly-wanita-sendal-karet-empuk-anti-slip-06715a54"
     },
     {
-      "short_id": "b4aa8ee6",
-      "slug": "jual-jims-honey-little-agnes-wallet-dompet-lipat-wanita-b4aa8ee6",
-      "title": "Jual JIMS HONEY - Little Agnes Wallet - Dompet Lipat Wanita",
+      "short_id": "c82ffcc3",
+      "slug": "new-launch-flowerglass-extrait-de-parfum-all-variant-parfum-wanita-floral-musky-c82ffcc3",
+      "title": "[NEW LAUNCH] Flowerglass Extrait De Parfum All Variant - Parfum Wanita Floral Musky Tahan Lama 18 Jam",
       "platform": "shopee",
-      "shop_name": "Produk JIMS HONEY OFFICIALSTORE",
+      "shop_name": null,
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 156000,
-      "discount_price": 60450,
+      "original_price": 259000,
+      "discount_price": 172900,
+      "discount_percentage": 33,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/1adc2a12.jpg?v=1797538922",
+      "published_at": "2026-12-17T20:22:02.181+00:00",
+      "expires_at": "2026-12-24T20:21:32.961+00:00",
+      "promo_url": "https://spillpromo.id/promo/new-launch-flowerglass-extrait-de-parfum-all-variant-parfum-wanita-floral-musky-c82ffcc3"
+    },
+    {
+      "short_id": "aa91f238",
+      "slug": "jual-paket-hemat-isi-2-ginza-advanced-hyaluronic-face-toner-105ml-x2-melembapkan-aa91f238",
+      "title": "Jual [PAKET HEMAT ISI 2] Ginza Advanced Hyaluronic Face Toner 105ml x2 | Melembapkan, Menyegarkan & Menjaga Hidrasi Kulit",
+      "platform": "shopee",
+      "shop_name": "Toko Online Ginza Official Store",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 75600,
+      "discount_price": 14400,
+      "discount_percentage": 81,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/326958ea.jpg?v=1797538888",
+      "published_at": "2026-12-17T20:21:28.418+00:00",
+      "expires_at": "2026-12-24T20:17:13.769+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-paket-hemat-isi-2-ginza-advanced-hyaluronic-face-toner-105ml-x2-melembapkan-aa91f238"
+    },
+    {
+      "short_id": "40ecb6f7",
+      "slug": "fitti-pants-popok-celana-all-size-s-xl-1-pack-super-jumbo-40ecb6f7",
+      "title": "Jual FITTI Pants - Popok Celana - All Size (S-XL) - 1 Pack Super Jumbo",
+      "platform": "shopee",
+      "shop_name": "Toko Online Unicharm Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 33920,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/c7608f2f.jpg?v=1797538872",
+      "published_at": "2026-12-17T20:21:12.329+00:00",
+      "expires_at": "2026-12-24T20:17:12.756+00:00",
+      "promo_url": "https://spillpromo.id/promo/fitti-pants-popok-celana-all-size-s-xl-1-pack-super-jumbo-40ecb6f7"
+    },
+    {
+      "short_id": "4bdc03fb",
+      "slug": "jual-polki-set-pembersih-kulkas-lap-microfiber-pembersih-kulkas-dapur-food-safe-4bdc03fb",
+      "title": "Jual Polki SET Pembersih Kulkas + Lap Microfiber - Pembersih Kulkas & Dapur Food Safe Fridge Anti Bacterial",
+      "platform": "shopee",
+      "shop_name": "Toko Online POLKI Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 64025,
+      "discount_price": 26880,
+      "discount_percentage": 58,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/4bdc03fb.jpg?v=1797538837",
+      "published_at": "2026-12-17T20:20:37.57+00:00",
+      "expires_at": "2026-12-24T20:17:07.729+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-polki-set-pembersih-kulkas-lap-microfiber-pembersih-kulkas-dapur-food-safe-4bdc03fb"
+    },
+    {
+      "short_id": "1cfd94fc",
+      "slug": "jual-glad2glow-perfect-blurring-powder-foundation-05-cinnamon-1cfd94fc",
+      "title": "Jual Glad2Glow Perfect Blurring Powder Foundation 05 Cinnamon",
+      "platform": "shopee",
+      "shop_name": "Toko Online Watsons Indonesia Official",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 89000,
+      "discount_price": 34960,
       "discount_percentage": 61,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/b4aa8ee6.jpg?v=1797447885",
-      "published_at": "2026-12-16T19:04:44.856+00:00",
-      "expires_at": "2026-12-23T19:03:55.296+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-jims-honey-little-agnes-wallet-dompet-lipat-wanita-b4aa8ee6"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/1cfd94fc.jpg?v=1797538820",
+      "published_at": "2026-12-17T20:20:20.607+00:00",
+      "expires_at": "2026-12-24T20:17:07.57+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-glad2glow-perfect-blurring-powder-foundation-05-cinnamon-1cfd94fc"
     },
     {
-      "short_id": "ddcea3ef",
-      "slug": "jual-azzura-compact-powder-bedak-padat-ddcea3ef",
-      "title": "Jual AZZURA Compact Powder Bedak Padat",
+      "short_id": "ead114b2",
+      "slug": "jual-oubada-kids-atasan-anak-perempuan-motif-polkadot-blouse-korean-style-1-15-t-ead114b2",
+      "title": "Jual Oubada Kids - Atasan Anak Perempuan Motif Polkadot Blouse Korean Style 1-15 Tahun Sleeveless Ruffle Renda Lucu",
       "platform": "shopee",
-      "shop_name": "Toko Online Azzura Official Shop",
+      "shop_name": "Produk Oubada Kids",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": null,
-      "discount_price": 15100,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ddcea3ef.jpg?v=1797447881",
-      "published_at": "2026-12-16T19:04:41.138+00:00",
-      "expires_at": "2026-12-23T19:03:55.269+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-azzura-compact-powder-bedak-padat-ddcea3ef"
-    },
-    {
-      "short_id": "be2649ea",
-      "slug": "jual-antarestar-official-dompet-kulit-pria-series-nomaro-synthetic-leather-dompe-be2649ea",
-      "title": "Jual ANTARESTAR Official - Dompet Kulit Pria Series Nomaro Synthetic Leather Dompet Lipat Pria Terbaru",
-      "platform": "shopee",
-      "shop_name": "Toko Online Antarestar Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": null,
-      "discount_price": 24288,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/be2649ea.jpg?v=1797447877",
-      "published_at": "2026-12-16T19:04:36.969+00:00",
-      "expires_at": "2026-12-23T19:03:55.052+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-antarestar-official-dompet-kulit-pria-series-nomaro-synthetic-leather-dompe-be2649ea"
-    },
-    {
-      "short_id": "6f5b9e99",
-      "slug": "jual-zm-zaskia-mecca-sadi-saudia-voil-hijab-polos-kerudung-segi-empat-6f5b9e99",
-      "title": "Jual ZM Zaskia Mecca - Sadi Saudia Voil Hijab Polos - Kerudung Segi Empat",
-      "platform": "shopee",
-      "shop_name": "Toko Online Zaskia Mecca Official Shop - Produk Resmi Terlengkap & Harga Terbaru Desember 2026",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 119000,
-      "discount_price": 18628,
-      "discount_percentage": 84,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/6f5b9e99.jpg?v=1797447872",
-      "published_at": "2026-12-16T19:04:32.667+00:00",
-      "expires_at": "2026-12-23T19:03:54.499+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-zm-zaskia-mecca-sadi-saudia-voil-hijab-polos-kerudung-segi-empat-6f5b9e99"
-    },
-    {
-      "short_id": "52f4d4fd",
-      "slug": "jual-emina-oh-so-kissable-tinted-balm-stick-lip-balm-merah-jingga-official-52f4d4fd",
-      "title": "Jual EMINA Oh So Kissable Tinted Balm Stick - Lip Balm | Merah Jingga Official",
-      "platform": "shopee",
-      "shop_name": "Toko Online Merah Jingga Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 37500,
-      "discount_price": 17999,
-      "discount_percentage": 52,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/52f4d4fd.jpg?v=1797447864",
-      "published_at": "2026-12-16T19:04:23.853+00:00",
-      "expires_at": "2026-12-23T19:03:53.469+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-emina-oh-so-kissable-tinted-balm-stick-lip-balm-merah-jingga-official-52f4d4fd"
-    },
-    {
-      "short_id": "a7b6dc3e",
-      "slug": "jual-murano-andrea-series-size-36-48-ms01-a7b6dc3e",
-      "title": "Jual Murano Andrea Series Size 36 - 48 MS01",
-      "platform": "shopee",
-      "shop_name": "Produk Murano Shoes",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 460000,
-      "discount_price": 17999,
-      "discount_percentage": 96,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/a7b6dc3e.jpg?v=1797447858",
-      "published_at": "2026-12-16T19:04:18.258+00:00",
-      "expires_at": "2026-12-23T19:03:45.062+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-murano-andrea-series-size-36-48-ms01-a7b6dc3e"
-    },
-    {
-      "short_id": "f5be5c30",
-      "slug": "jual-dfender-celana-pendek-olahraga-pria-running-jogging-outdoor-indoor-simpel-p-f5be5c30",
-      "title": "Jual Dfender Celana Pendek Olahraga Pria Running Jogging Outdoor Indoor Simpel Polos Quickdry Matt Despo",
-      "platform": "shopee",
-      "shop_name": "Toko Online Dfender Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 100000,
-      "discount_price": 26998,
-      "discount_percentage": 73,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/f5be5c30.jpg?v=1797447853",
-      "published_at": "2026-12-16T19:04:13.418+00:00",
-      "expires_at": "2026-12-23T19:03:45.023+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-dfender-celana-pendek-olahraga-pria-running-jogging-outdoor-indoor-simpel-p-f5be5c30"
-    },
-    {
-      "short_id": "5d9bf25b",
-      "slug": "jual-azarine-acne-spot-serum-obat-totol-jerawat-20ml-5d9bf25b",
-      "title": "Jual Azarine Acne Spot Serum Obat Totol Jerawat 20ml",
-      "platform": "shopee",
-      "shop_name": "Toko Online Azarine Cosmetic Official Shop - Produk Resmi Terlengkap & Harga Terbaru Desember 2026",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": null,
-      "discount_price": 19300,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/5d9bf25b.jpg?v=1797447849",
-      "published_at": "2026-12-16T19:04:08.824+00:00",
-      "expires_at": "2026-12-23T19:03:44.794+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-azarine-acne-spot-serum-obat-totol-jerawat-20ml-5d9bf25b"
-    },
-    {
-      "short_id": "dc52d1dd",
-      "slug": "jual-celana-cargo-panjang-pria-original-slim-fit-cargo-pants-bahan-elastis-hitam-dc52d1dd",
-      "title": "Jual Celana Cargo Panjang Pria Original Slim fit Cargo Pants bahan Elastis Hitam CPP1101",
-      "platform": "shopee",
-      "shop_name": "Produk HIQPRO_official",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 338000,
-      "discount_price": 17999,
-      "discount_percentage": 95,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/dc52d1dd.jpg?v=1797447844",
-      "published_at": "2026-12-16T19:04:04.465+00:00",
-      "expires_at": "2026-12-23T19:03:44.763+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-celana-cargo-panjang-pria-original-slim-fit-cargo-pants-bahan-elastis-hitam-dc52d1dd"
-    },
-    {
-      "short_id": "af836f90",
-      "slug": "jual-yeona-dune-jeans-non-stretchy-denim-s-xxl-af836f90",
-      "title": "Jual Yeona - Dune Jeans Non-Stretchy Denim S-XXL",
-      "platform": "shopee",
-      "shop_name": "Produk HANA.STOORE",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": null,
-      "discount_price": 17999,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/af836f90.jpg?v=1797447840",
-      "published_at": "2026-12-16T19:04:00.485+00:00",
-      "expires_at": "2026-12-23T19:03:44.595+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-yeona-dune-jeans-non-stretchy-denim-s-xxl-af836f90"
-    },
-    {
-      "short_id": "b3616671",
-      "slug": "jual-ossu-kids-tshirt-bmth-kool-aid-8-yo-kaos-anak-1-8-tahun-b3616671",
-      "title": "Jual OSSU KIDS TSHIRT BMTH - KOOL AID - 8 YO | KAOS ANAK 1-8 Tahun",
-      "platform": "shopee",
-      "shop_name": "Toko Online Ossu Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 110000,
-      "discount_price": 17999,
-      "discount_percentage": 84,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/b3616671.jpg?v=1797447836",
-      "published_at": "2026-12-16T19:03:56.276+00:00",
-      "expires_at": "2026-12-23T19:03:44.318+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-ossu-kids-tshirt-bmth-kool-aid-8-yo-kaos-anak-1-8-tahun-b3616671"
-    },
-    {
-      "short_id": "b140d7bf",
-      "slug": "jual-carvil-sandal-pria-duntex-m-b140d7bf",
-      "title": "Jual Carvil Sandal Pria DUNTEX - M",
-      "platform": "shopee",
-      "shop_name": "Toko Online Carvil Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": null,
-      "discount_price": 37040,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/b140d7bf.jpg?v=1797447832",
-      "published_at": "2026-12-16T19:03:52.388+00:00",
-      "expires_at": "2026-12-23T19:03:33.989+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-carvil-sandal-pria-duntex-m-b140d7bf"
-    },
-    {
-      "short_id": "e1b96fe9",
-      "slug": "jual-yubin-overall-ld110-pjg118-polos-dress-korean-look-mayung-muslim-jumbo-xxl-e1b96fe9",
-      "title": "Jual YUBIN OVERALL LD110 PJG118 POLOS DRESS KOREAN LOOK MAYUNG MUSLIM JUMBO XXL BIGSIZE MURAH",
-      "platform": "shopee",
-      "shop_name": "Produk SS Collection JKT",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 120000,
-      "discount_price": 17999,
-      "discount_percentage": 85,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/e1b96fe9.jpg?v=1797447828",
-      "published_at": "2026-12-16T19:03:48.031+00:00",
-      "expires_at": "2026-12-23T19:03:33.64+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-yubin-overall-ld110-pjg118-polos-dress-korean-look-mayung-muslim-jumbo-xxl-e1b96fe9"
-    },
-    {
-      "short_id": "3acd2c2e",
-      "slug": "jual-cammomile-hijab-laser-collection-special-price-3acd2c2e",
-      "title": "Jual Cammomile Hijab LASER Collection special price",
-      "platform": "shopee",
-      "shop_name": "Toko Online Cammomile Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 75000,
-      "discount_price": 5999,
+      "original_price": 85800,
+      "discount_price": 7080,
       "discount_percentage": 92,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/3acd2c2e.jpg?v=1797447818",
-      "published_at": "2026-12-16T19:03:38.235+00:00",
-      "expires_at": "2026-12-23T19:03:32.914+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-cammomile-hijab-laser-collection-special-price-3acd2c2e"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ead114b2.jpg?v=1797538769",
+      "published_at": "2026-12-17T20:19:29.448+00:00",
+      "expires_at": "2026-12-24T20:17:00.25+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-oubada-kids-atasan-anak-perempuan-motif-polkadot-blouse-korean-style-1-15-t-ead114b2"
     },
     {
-      "short_id": "24deaaec",
-      "slug": "jual-tteuda-baju-wanita-rib-top-tali-serut-samping-rajut-premium-baju-cewek-keki-24deaaec",
-      "title": "Jual [TTEUDA] Baju Wanita Rib Top Tali Serut Samping Rajut Premium | Baju Cewek Kekinian Tali Serut Knit Premium | Atasan Wanita Serut Samping Knit Premium XEB",
+      "short_id": "07a365e5",
+      "slug": "jual-hand-body-lotion-klinsen-whitening-goat-s-milk-250-ml-07a365e5",
+      "title": "Jual Hand Body Lotion Klinsen Whitening Goat's Milk 250 ml",
       "platform": "shopee",
-      "shop_name": "Produk tteuda",
+      "shop_name": "Toko Online DKI.Shop Official Store",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 159998,
-      "discount_price": 10989,
-      "discount_percentage": 93,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/24deaaec.jpg?v=1797447813",
-      "published_at": "2026-12-16T19:03:33.641+00:00",
-      "expires_at": "2026-12-23T19:03:32.534+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-tteuda-baju-wanita-rib-top-tali-serut-samping-rajut-premium-baju-cewek-keki-24deaaec"
+      "original_price": 40000,
+      "discount_price": 11812,
+      "discount_percentage": 70,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/07a365e5.jpg?v=1797538745",
+      "published_at": "2026-12-17T20:19:05.373+00:00",
+      "expires_at": "2026-12-24T20:16:57.952+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-hand-body-lotion-klinsen-whitening-goat-s-milk-250-ml-07a365e5"
     },
     {
-      "short_id": "9647c10f",
-      "slug": "jual-glamazing-jeju-cactus-infused-micellar-water-270-ml-makeup-remover-waterpro-9647c10f",
-      "title": "Jual GLAMAZING - Jeju Cactus Infused Micellar Water 270 ml Makeup Remover Waterproof No Alcohol",
-      "platform": "shopee",
-      "shop_name": "Toko Online Glamazing Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 90000,
-      "discount_price": 21000,
-      "discount_percentage": 77,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/9647c10f.jpg?v=1797445986",
-      "published_at": "2026-12-16T18:33:06.488+00:00",
-      "expires_at": "2026-12-23T18:32:57.208+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-glamazing-jeju-cactus-infused-micellar-water-270-ml-makeup-remover-waterpro-9647c10f"
-    },
-    {
-      "short_id": "e35516cf",
-      "slug": "jual-lightplus-by-wardah-face-wash-low-ph-nano-niacinamide-hyaluronic-zinc-whip-e35516cf",
-      "title": "Jual Lightplus by Wardah Face Wash Low pH Nano Niacinamide Hyaluronic Zinc Whip Facial Foam 50 ml | Sabun Cuci Muka Cleansing Pembersih Wajah Terhidrasi Bersih Melembapkan Mencerahkan Kulit Kusam",
-      "platform": "shopee",
-      "shop_name": "Toko Online Lightplus Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 49000,
-      "discount_price": 16500,
-      "discount_percentage": 66,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/e35516cf.jpg?v=1797445981",
-      "published_at": "2026-12-16T18:33:00.194+00:00",
-      "expires_at": "2026-12-23T18:32:57.107+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-lightplus-by-wardah-face-wash-low-ph-nano-niacinamide-hyaluronic-zinc-whip-e35516cf"
-    },
-    {
-      "short_id": "d2d2d110",
-      "slug": "jual-fortklass-chino-pants-celana-panjang-chinos-pria-formal-d2d2d110",
-      "title": "Jual FortKlass Chino Pants Celana Panjang Chinos Pria Formal",
-      "platform": "shopee",
-      "shop_name": "Toko Online Fortklass",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 369000,
-      "discount_price": 17000,
-      "discount_percentage": 95,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/d2d2d110.jpg?v=1797445734",
-      "published_at": "2026-12-16T18:28:54.108+00:00",
-      "expires_at": "2026-12-23T18:28:52.113+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-fortklass-chino-pants-celana-panjang-chinos-pria-formal-d2d2d110"
-    },
-    {
-      "short_id": "ec7f5146",
-      "slug": "jual-jiniso-earth-tone-pashmina-hijab-basic-aura-ec7f5146",
-      "title": "Jual JINISO Earth Tone Pashmina Hijab Basic AURA",
+      "short_id": "62d3e2bb",
+      "slug": "jual-jiniso-earth-tone-hijab-pashmina-basic-aura-62d3e2bb",
+      "title": "Jual JINISO Earth Tone Hijab Pashmina Basic AURA",
       "platform": "shopee",
       "shop_name": "Toko Online JINISO Official Shop - Produk Resmi Terlengkap & Harga Terbaru Desember 2026",
       "category": {
@@ -538,372 +160,750 @@
         "name": "Lainnya"
       },
       "original_price": 198000,
-      "discount_price": 23959,
-      "discount_percentage": 88,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ec7f5146.jpg?v=1797445725",
-      "published_at": "2026-12-16T18:28:45.111+00:00",
-      "expires_at": "2026-12-23T18:28:44.266+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-jiniso-earth-tone-pashmina-hijab-basic-aura-ec7f5146"
+      "discount_price": 17584,
+      "discount_percentage": 91,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/62d3e2bb.jpg?v=1797538687",
+      "published_at": "2026-12-17T20:18:07.747+00:00",
+      "expires_at": "2026-12-24T20:16:50.707+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-jiniso-earth-tone-hijab-pashmina-basic-aura-62d3e2bb"
     },
     {
-      "short_id": "c3199161",
-      "slug": "jual-kaos-polos-polycotton-30-s-kaos-polos-t-shirt-polycotton-30-s-100-polyester-c3199161",
-      "title": "Jual Kaos Polos Polycotton 30's / Kaos Polos T-Shirt Polycotton 30's (100%Polyester bahan premium)",
+      "short_id": "dfe52c6e",
+      "slug": "ciptadent-sikat-gigi-classic-reguler-soft-pack-isi-3-4-pcs-dfe52c6e",
+      "title": "Jual Ciptadent Sikat Gigi Classic Reguler Soft Pack Isi 3 - 4 pcs",
       "platform": "shopee",
-      "shop_name": "Produk Kaospolosjaya",
+      "shop_name": "Situs Belanja Online Terlengkap & Terpercaya",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": null,
-      "discount_price": 19507,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/c3199161.jpg?v=1797445716",
-      "published_at": "2026-12-16T18:28:36.107+00:00",
-      "expires_at": "2026-12-23T18:28:35.143+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-kaos-polos-polycotton-30-s-kaos-polos-t-shirt-polycotton-30-s-100-polyester-c3199161"
+      "original_price": 28300,
+      "discount_price": 19700,
+      "discount_percentage": 30,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/71d1bc7c.jpg?v=1797538629",
+      "published_at": "2026-12-17T20:17:09.13+00:00",
+      "expires_at": "2026-12-24T20:16:49.909+00:00",
+      "promo_url": "https://spillpromo.id/promo/ciptadent-sikat-gigi-classic-reguler-soft-pack-isi-3-4-pcs-dfe52c6e"
     },
     {
-      "short_id": "e48d3f9d",
-      "slug": "jual-mustika-ratu-ramuan-penyubur-rambut-175ml-perawatan-rambut-rontok-e48d3f9d",
-      "title": "Jual Mustika Ratu Ramuan Penyubur Rambut 175ml Perawatan Rambut Rontok",
+      "short_id": "9aca647b",
+      "slug": "promo-cyeecare-tone-up-cream-niacinamide-arbutin-brightening-moisturizer-20g-9aca647b",
+      "title": "[Promo] Cyeecare Tone Up Cream Niacinamide & Arbutin Brightening Moisturizer 20g",
       "platform": "shopee",
-      "shop_name": "Toko Online Mustika Ratu Official Shop",
+      "shop_name": "Toko Online Cyeecare Official Store",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": null,
-      "discount_price": 20380,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/e48d3f9d.jpg?v=1797445700",
-      "published_at": "2026-12-16T18:28:20.568+00:00",
-      "expires_at": "2026-12-23T18:28:19.455+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-mustika-ratu-ramuan-penyubur-rambut-175ml-perawatan-rambut-rontok-e48d3f9d"
-    },
-    {
-      "short_id": "5a9fadfc",
-      "slug": "jual-fortklass-gremi-hem-pria-lengan-panjang-kemeja-cowok-polos-kemeja-casual-wa-5a9fadfc",
-      "title": "Jual FortKlass GREMI Hem Pria Lengan Panjang Kemeja Cowok Polos Kemeja Casual Warna Biru Kemeja Pria Cowo Cowok Kemejan pria Rayon",
-      "platform": "shopee",
-      "shop_name": "Toko Online Fortklass",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 272000,
-      "discount_price": 17000,
-      "discount_percentage": 94,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/5a9fadfc.jpg?v=1797445696",
-      "published_at": "2026-12-16T18:28:16.017+00:00",
-      "expires_at": "2026-12-23T18:28:12.934+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-fortklass-gremi-hem-pria-lengan-panjang-kemeja-cowok-polos-kemeja-casual-wa-5a9fadfc"
-    },
-    {
-      "short_id": "43a63cf2",
-      "slug": "jual-kahf-bright-fresh-sunscreen-serum-spf-35-pa-30ml-man-corner-43a63cf2",
-      "title": "Jual Kahf Bright Fresh Sunscreen Serum SPF 35 PA++++ 30ml | Man Corner",
-      "platform": "shopee",
-      "shop_name": "Toko Online Man Corner Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 89000,
-      "discount_price": 17999,
-      "discount_percentage": 80,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/43a63cf2.jpg?v=1797445691",
-      "published_at": "2026-12-16T18:28:10.879+00:00",
-      "expires_at": "2026-12-23T18:28:09.946+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-kahf-bright-fresh-sunscreen-serum-spf-35-pa-30ml-man-corner-43a63cf2"
-    },
-    {
-      "short_id": "f923fd90",
-      "slug": "jual-fortklass-arkana-biru-kemeja-polos-pria-lengan-panjang-formal-f923fd90",
-      "title": "Jual FortKlass ARKANA Biru Kemeja Polos Pria Lengan Panjang Formal",
-      "platform": "shopee",
-      "shop_name": "Toko Online Fortklass",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 378000,
-      "discount_price": 17000,
+      "original_price": 366000,
+      "discount_price": 13300,
       "discount_percentage": 96,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/f923fd90.jpg?v=1797445686",
-      "published_at": "2026-12-16T18:28:06.436+00:00",
-      "expires_at": "2026-12-23T18:28:02.17+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-fortklass-arkana-biru-kemeja-polos-pria-lengan-panjang-formal-f923fd90"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/9aca647b.jpg?v=1797538279",
+      "published_at": "2026-12-17T20:11:19.786+00:00",
+      "expires_at": "2026-12-24T20:10:21.593+00:00",
+      "promo_url": "https://spillpromo.id/promo/promo-cyeecare-tone-up-cream-niacinamide-arbutin-brightening-moisturizer-20g-9aca647b"
     },
     {
-      "short_id": "6c70f6d7",
-      "slug": "jual-by-chibee-kasur-bayi-set-kelambu-terbaik-baby-nest-kelambu-kenyamanan-optim-6c70f6d7",
-      "title": "Jual By Chibee - Kasur Bayi Set Kelambu Terbaik/ Baby Nest Kelambu Kenyamanan Optimal untuk Si Kecil",
+      "short_id": "eb003a03",
+      "slug": "tropicana-slim-sweetener-diabtx-50-sachet-pemanis-untuk-diabetesi-eb003a03",
+      "title": "Tropicana Slim Sweetener Diabtx 50 Sachet - Pemanis untuk Diabetesi",
       "platform": "shopee",
-      "shop_name": "Toko Online Chibee Indonesia",
+      "shop_name": "Toko Online Nutrimart",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
       "original_price": null,
-      "discount_price": 17999,
+      "discount_price": 35200,
       "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/6c70f6d7.jpg?v=1797445681",
-      "published_at": "2026-12-16T18:28:01.269+00:00",
-      "expires_at": "2026-12-23T18:27:58.998+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-by-chibee-kasur-bayi-set-kelambu-terbaik-baby-nest-kelambu-kenyamanan-optim-6c70f6d7"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/eb003a03.jpg?v=1797538262",
+      "published_at": "2026-12-17T20:11:02.344+00:00",
+      "expires_at": "2026-12-24T20:10:21.404+00:00",
+      "promo_url": "https://spillpromo.id/promo/tropicana-slim-sweetener-diabtx-50-sachet-pemanis-untuk-diabetesi-eb003a03"
     },
     {
-      "short_id": "62b7ab81",
-      "slug": "jual-shampoo-baby-kids-natural-gentle-hair-wash-shampo-bayi-anak-maskit-250ml-62b7ab81",
-      "title": "Jual Shampoo Baby & Kids Natural Gentle Hair Wash Shampo Bayi & Anak Maskit 250ml",
+      "short_id": "e079c5e3",
+      "slug": "ms-glow-paket-wajah-ecer-night-cream-whitening-acne-ultimate-luminous-cell-dna-w-e079c5e3",
+      "title": "MS GLOW PAKET WAJAH & Ecer Night Cream Whitening Acne Ultimate Luminous Cell DNA WCD Booster Series Malam Krim Siang Day Facial Wash Beauty Toner Maker Men Eye Serum Gold DTE Salmon Blemish Air",
       "platform": "shopee",
-      "shop_name": "Toko Online Maskit Store Official Shop",
+      "shop_name": "Produk RINNA DIAZELLA Official Shop",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 55800,
-      "discount_price": 28543,
-      "discount_percentage": 49,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/62b7ab81.jpg?v=1797445677",
-      "published_at": "2026-12-16T18:27:57.1+00:00",
-      "expires_at": "2026-12-23T18:27:55.085+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-shampoo-baby-kids-natural-gentle-hair-wash-shampo-bayi-anak-maskit-250ml-62b7ab81"
+      "original_price": null,
+      "discount_price": 99,
+      "discount_percentage": null,
+      "image_url": null,
+      "published_at": "2026-12-17T20:10:47.962+00:00",
+      "expires_at": "2026-12-24T20:10:20.686+00:00",
+      "promo_url": "https://spillpromo.id/promo/ms-glow-paket-wajah-ecer-night-cream-whitening-acne-ultimate-luminous-cell-dna-w-e079c5e3"
     },
     {
-      "short_id": "155cd02b",
-      "slug": "madelon-boxer-trunks-4-12pcs-celana-dalam-katun-pria-art-8282-155cd02b",
-      "title": "Madelon BOXER Trunks ( 4-12PCS ) Celana Dalam Katun Pria Art 8282",
+      "short_id": "ce1867cb",
+      "slug": "seongjae-lubricant-50ml-pelumas-pria-dan-wanita-ce1867cb",
+      "title": "Seongjae Lubricant 50ml Pelumas Pria dan Wanita",
+      "platform": "shopee",
+      "shop_name": "Situs Belanja Online Terlengkap & Terpercaya",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 74800,
+      "discount_price": 11500,
+      "discount_percentage": 85,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ce1867cb.jpg?v=1797538223",
+      "published_at": "2026-12-17T20:10:23.69+00:00",
+      "expires_at": "2026-12-24T20:10:20.651+00:00",
+      "promo_url": "https://spillpromo.id/promo/seongjae-lubricant-50ml-pelumas-pria-dan-wanita-ce1867cb"
+    },
+    {
+      "short_id": "c948d45f",
+      "slug": "yobebee-celia-skort-rok-celana-pendek-anak-perempuan-4-9-tahun-c948d45f",
+      "title": "Yobebee Celia Skort Rok Celana Pendek Anak Perempuan 4-9 Tahun",
+      "platform": "shopee",
+      "shop_name": "Toko Online Yobebee Official Store",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 30000,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/c948d45f.jpg?v=1797538201",
+      "published_at": "2026-12-17T20:10:01.346+00:00",
+      "expires_at": "2026-12-24T20:07:52.04+00:00",
+      "promo_url": "https://spillpromo.id/promo/yobebee-celia-skort-rok-celana-pendek-anak-perempuan-4-9-tahun-c948d45f"
+    },
+    {
+      "short_id": "6fd94261",
+      "slug": "beli-2-lebih-hemat-morris-eau-de-perfume-gourmand-special-edition-100ml-parfume-6fd94261",
+      "title": "BELI 2 LEBIH HEMAT - Morris Eau De Perfume Gourmand Special Edition 100ml |Parfume Aroma Manis Kue Vanilla | Perfume Wanita Wangi Tahan Lama",
+      "platform": "shopee",
+      "shop_name": "Toko Online Morris Parfume Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 47840,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/cf6d5e59.jpg?v=1797538176",
+      "published_at": "2026-12-17T20:09:35.989+00:00",
+      "expires_at": "2026-12-24T20:07:49.795+00:00",
+      "promo_url": "https://spillpromo.id/promo/beli-2-lebih-hemat-morris-eau-de-perfume-gourmand-special-edition-100ml-parfume-6fd94261"
+    },
+    {
+      "short_id": "8bd3a092",
+      "slug": "trailtop-gym-ball-free-pompa-gym-ball-ibu-hamil-65-75cm-bola-yoga-alat-olahraga-8bd3a092",
+      "title": "TrailTop Gym Ball Free Pompa Gym Ball Ibu Hamil 65/75cm Bola Yoga Alat Olahraga",
+      "platform": "shopee",
+      "shop_name": "Toko Online TrailTop Official Store",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 39440,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/8bd3a092.jpg?v=1797538158",
+      "published_at": "2026-12-17T20:09:17.693+00:00",
+      "expires_at": "2026-12-24T20:07:49.819+00:00",
+      "promo_url": "https://spillpromo.id/promo/trailtop-gym-ball-free-pompa-gym-ball-ibu-hamil-65-75cm-bola-yoga-alat-olahraga-8bd3a092"
+    },
+    {
+      "short_id": "4e002fea",
+      "slug": "jual-5-pcs-animate-5x-active-whitening-series-5in1-tanpa-pouch-paket-skincare-wh-4e002fea",
+      "title": "[5 PCS] Animate 5x Active Whitening Series 5in1 Tanpa Pouch - Paket Skincare Whitening & Glow - Skincare Paket 1 Set Lengkap",
+      "platform": "shopee",
+      "shop_name": "Toko Online Animate Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 53028,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/c36bc7ce.jpg?v=1797538100",
+      "published_at": "2026-12-17T20:08:20.779+00:00",
+      "expires_at": "2026-12-24T20:07:49.441+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-5-pcs-animate-5x-active-whitening-series-5in1-tanpa-pouch-paket-skincare-wh-4e002fea"
+    },
+    {
+      "short_id": "237cff33",
+      "slug": "jual-milk-recipe-brightening-body-toner-100ml-toner-pencerah-badan-pencerah-keti-237cff33",
+      "title": "Jual Milk Recipe Brightening Body Toner 100ml - Toner Pencerah Badan, Ketiak, Leher, AHA & Niacinamide",
+      "platform": "shopee",
+      "shop_name": "Toko Online Milk Recipe Official Store",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 24080,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ba0e5343.jpg?v=1797537611",
+      "published_at": "2026-12-17T20:00:11.082+00:00",
+      "expires_at": "2026-12-24T19:58:32.091+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-milk-recipe-brightening-body-toner-100ml-toner-pencerah-badan-pencerah-keti-237cff33"
+    },
+    {
+      "short_id": "253cf4f6",
+      "slug": "jual-hanasui-mattedorable-lip-cream-matcha-latte-edition-lip-cream-double-mouist-253cf4f6",
+      "title": "Jual Hanasui Mattedorable Lip Cream Matcha Latte Edition - Lip Cream Double Mouisturizing With Vitamin E Pigmented Velvet Finish & Non - Transferable",
+      "platform": "shopee",
+      "shop_name": "Toko Online Hanasui Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 44757,
+      "discount_price": 17200,
+      "discount_percentage": 62,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/253cf4f6.jpg?v=1797537587",
+      "published_at": "2026-12-17T19:59:46.799+00:00",
+      "expires_at": "2026-12-24T19:58:10.658+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-hanasui-mattedorable-lip-cream-matcha-latte-edition-lip-cream-double-mouist-253cf4f6"
+    },
+    {
+      "short_id": "1edb6e6e",
+      "slug": "jual-nf-kaos-o-neck-desain-croptop-bahan-knit-rib-premium-stretchy-bisa-cod-1edb6e6e",
+      "title": "Jual NF - Kaos O-neck Desain Croptop, Bahan Knit Rib Premium, Stretchy (bisa COD)",
+      "platform": "shopee",
+      "shop_name": "Produk Naira Fashion12",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 45000,
+      "discount_price": 1950,
+      "discount_percentage": 96,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/1edb6e6e.jpg?v=1797537564",
+      "published_at": "2026-12-17T19:59:23.932+00:00",
+      "expires_at": "2026-12-24T19:58:10.396+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-nf-kaos-o-neck-desain-croptop-bahan-knit-rib-premium-stretchy-bisa-cod-1edb6e6e"
+    },
+    {
+      "short_id": "b6002174",
+      "slug": "jual-clearance-ed-01-2027-haruharu-black-rice-soft-peeling-gel-100ml-2-b6002174",
+      "title": "Jual [CLEARANCE ED: 01/2027] Haruharu Black Rice Soft Peeling Gel 100ml [2]",
+      "platform": "shopee",
+      "shop_name": "Toko Online Haruharu Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 26400,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/b6002174.jpg?v=1797537516",
+      "published_at": "2026-12-17T19:58:36.477+00:00",
+      "expires_at": "2026-12-24T19:58:09.82+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-clearance-ed-01-2027-haruharu-black-rice-soft-peeling-gel-100ml-2-b6002174"
+    },
+    {
+      "short_id": "64f3a306",
+      "slug": "jual-luna-stripe-kemeja-fitted-wanita-terbaru-semiwool-64f3a306",
+      "title": "Jual Luna Stripe Kemeja Fitted Wanita Terbaru Semiwool",
+      "platform": "shopee",
+      "shop_name": "Produk Anik Aufa Store",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 55000,
+      "discount_price": 18000,
+      "discount_percentage": 67,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/64f3a306.jpg?v=1797537491",
+      "published_at": "2026-12-17T19:58:11.533+00:00",
+      "expires_at": "2026-12-24T19:58:09.697+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-luna-stripe-kemeja-fitted-wanita-terbaru-semiwool-64f3a306"
+    },
+    {
+      "short_id": "9b96697a",
+      "slug": "hannochs-lampu-bohlam-led-trinity-9w-cahaya-putih-9b96697a",
+      "title": "Hannochs Lampu Bohlam LED Trinity 9W Cahaya Putih",
       "platform": "shopee",
       "shop_name": null,
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 250000,
-      "discount_price": 90000,
-      "discount_percentage": 64,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/155cd02b.jpg?v=1797444977",
-      "published_at": "2026-12-16T18:16:17.118+00:00",
-      "expires_at": "2026-12-23T18:15:59.039+00:00",
-      "promo_url": "https://spillpromo.id/promo/madelon-boxer-trunks-4-12pcs-celana-dalam-katun-pria-art-8282-155cd02b"
+      "original_price": 45000,
+      "discount_price": 28200,
+      "discount_percentage": 37,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/9b96697a.jpg?v=1797537190",
+      "published_at": "2026-12-17T19:53:10.715+00:00",
+      "expires_at": "2026-12-24T19:52:41.058+00:00",
+      "promo_url": "https://spillpromo.id/promo/hannochs-lampu-bohlam-led-trinity-9w-cahaya-putih-9b96697a"
     },
     {
-      "short_id": "4ca43942",
-      "slug": "kahf-oil-and-acne-care-face-wash-sabun-pembersih-wajah-pria-untuk-jerawat-merah-4ca43942",
-      "title": "Kahf Oil and Acne Care Face Wash - Sabun Pembersih Wajah Pria Untuk Jerawat | Merah Jingga Official",
+      "short_id": "d0998bb5",
+      "slug": "isku-kunci-sok-set-53-pcs-full-tool-kit-1-4-inch-d0998bb5",
+      "title": "ISKU Kunci Sok Set 53pcs Kunci Shock Set Lengkap Kunci Mata Sok 53 PCS Set Socket (1/4 \") Full TOOL KIT 20PCS Kunci Mata Shock Dan 21pcs Drill Bit",
       "platform": "shopee",
-      "shop_name": "Toko Online Merah Jingga Official Store",
+      "shop_name": null,
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 65000,
-      "discount_price": 17999,
-      "discount_percentage": 72,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/4ca43942.jpg?v=1797444797",
-      "published_at": "2026-12-16T18:13:16.772+00:00",
-      "expires_at": "2026-12-23T18:11:38.345+00:00",
-      "promo_url": "https://spillpromo.id/promo/kahf-oil-and-acne-care-face-wash-sabun-pembersih-wajah-pria-untuk-jerawat-merah-4ca43942"
+      "original_price": 299000,
+      "discount_price": 207900,
+      "discount_percentage": 30,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/adad2f62.jpg?v=1797537173",
+      "published_at": "2026-12-17T19:52:53.16+00:00",
+      "expires_at": "2026-12-24T19:52:36.68+00:00",
+      "promo_url": "https://spillpromo.id/promo/isku-kunci-sok-set-53-pcs-full-tool-kit-1-4-inch-d0998bb5"
     },
     {
-      "short_id": "8909f500",
-      "slug": "jual-size-up-skintific-glowing-brightening-cleanser-120ml-niacinamide-facial-was-8909f500",
-      "title": "[SIZE UP!!] SKINTIFIC - Glowing Brightening Cleanser 120ml | Niacinamide Facial Wash Kulit Kusam Sabun Cuci Muka Dullness Pore Acne Care Barrier Exfoliating Whitening Blackhead Removal Calming",
+      "short_id": "b1c24585",
+      "slug": "hannochs-lampu-downlight-led-vogue-9w-ibr-cahaya-putih-inbow-b1c24585",
+      "title": "Hannochs Lampu Downlight LED Vogue 9W IBR Cahaya Putih INBOW",
       "platform": "shopee",
-      "shop_name": "Toko Online SKINTIFIC Official Store",
+      "shop_name": null,
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 259000,
-      "discount_price": 41120,
-      "discount_percentage": 84,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/b8c1f677.jpg?v=1797444779",
-      "published_at": "2026-12-16T18:12:59.103+00:00",
-      "expires_at": "2026-12-23T18:11:38.257+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-size-up-skintific-glowing-brightening-cleanser-120ml-niacinamide-facial-was-8909f500"
+      "original_price": 72000,
+      "discount_price": 50700,
+      "discount_percentage": 30,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/df35daa0.jpg?v=1797537152",
+      "published_at": "2026-12-17T19:52:32.465+00:00",
+      "expires_at": "2026-12-24T19:52:31.677+00:00",
+      "promo_url": "https://spillpromo.id/promo/hannochs-lampu-downlight-led-vogue-9w-ibr-cahaya-putih-inbow-b1c24585"
     },
     {
-      "short_id": "1f9cfb78",
-      "slug": "3second-kaos-pria-lengan-pendek-regular-fit-katun-flowing-ol-c970425-1f9cfb78",
-      "title": "3Second Kaos Pria Lengan Pendek Regular Fit Katun Flowing OL-C970425",
+      "short_id": "46b68ea5",
+      "slug": "jual-sandal-wanita-azza-fashion-casual-elegan-model-random-harga-promo-cuci-guda-46b68ea5",
+      "title": "Jual Sandal Wanita AZZA Fashion Casual Elegan Model Random Harga Promo Cuci Gudang 11.11",
       "platform": "shopee",
-      "shop_name": "Toko Online 3Second Official Shop",
+      "shop_name": "Produk AZZA-FASHION",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 99000,
+      "discount_price": 11000,
+      "discount_percentage": 89,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/46b68ea5.jpg?v=1797535349",
+      "published_at": "2026-12-17T19:22:29.4+00:00",
+      "expires_at": "2026-12-24T19:19:21.315+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-sandal-wanita-azza-fashion-casual-elegan-model-random-harga-promo-cuci-guda-46b68ea5"
+    },
+    {
+      "short_id": "9cf4d8e5",
+      "slug": "jual-butikchlaris-mine-vest-rompi-outer-atasan-wanita-sleeveless-9cf4d8e5",
+      "title": "Jual Butikchlaris - Mine Vest Rompi Outer Atasan Wanita Sleeveless",
+      "platform": "shopee",
+      "shop_name": "Produk Butikchlaris",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
       "original_price": null,
-      "discount_price": 12999,
+      "discount_price": 16000,
       "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/1f9cfb78.jpg?v=1797444761",
-      "published_at": "2026-12-16T18:12:41.112+00:00",
-      "expires_at": "2026-12-23T18:11:29.234+00:00",
-      "promo_url": "https://spillpromo.id/promo/3second-kaos-pria-lengan-pendek-regular-fit-katun-flowing-ol-c970425-1f9cfb78"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/9cf4d8e5.jpg?v=1797535316",
+      "published_at": "2026-12-17T19:21:56.009+00:00",
+      "expires_at": "2026-12-24T19:19:17.464+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-butikchlaris-mine-vest-rompi-outer-atasan-wanita-sleeveless-9cf4d8e5"
     },
     {
-      "short_id": "77ea0680",
-      "slug": "beeme-nourishing-balm-skincare-ibu-dan-anak-77ea0680",
-      "title": "Beeme Nourishing Balm | SKINCARE IBU DAN ANAK",
+      "short_id": "5b70b5d7",
+      "slug": "hannochs-lampu-kipas-angin-plafon-led-2in1-windy-fan-light-15w-cct-e27-23inch-mu-5b70b5d7",
+      "title": "Hannochs Lampu Kipas Angin Plafon LED 2in1 Windy Fan light 15W CCT E27 23Inch - Multifungsi Dengan Peredupan Remote Control",
       "platform": "shopee",
-      "shop_name": "Toko Online Beeme Official Shop",
+      "shop_name": null,
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 500000,
+      "discount_price": 273300,
+      "discount_percentage": 45,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ed23e764.jpg?v=1797535251",
+      "published_at": "2026-12-17T19:20:51.565+00:00",
+      "expires_at": "2026-12-24T19:16:54.984+00:00",
+      "promo_url": "https://spillpromo.id/promo/hannochs-lampu-kipas-angin-plafon-led-2in1-windy-fan-light-15w-cct-e27-23inch-mu-5b70b5d7"
+    },
+    {
+      "short_id": "32ecbeab",
+      "slug": "isku-digital-multimeter-multitester-digital-avometer-alat-ukur-listrik-anti-baka-32ecbeab",
+      "title": "ISKU Digital Multimeter Multitester Digital Avometer Alat Ukur Listrik Anti Bakar Anti Konslet Akurasi Tinggi Layar HD Backlight Untuk Pemula",
+      "platform": "shopee",
+      "shop_name": null,
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 278000,
+      "discount_price": 141900,
+      "discount_percentage": 49,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/46320270.jpg?v=1797535181",
+      "published_at": "2026-12-17T19:19:41.085+00:00",
+      "expires_at": "2026-12-24T19:14:13.433+00:00",
+      "promo_url": "https://spillpromo.id/promo/isku-digital-multimeter-multitester-digital-avometer-alat-ukur-listrik-anti-baka-32ecbeab"
+    },
+    {
+      "short_id": "0421d653",
+      "slug": "isku-mesin-gerinda-tangan-850w-angle-grinder-multifunction-0421d653",
+      "title": "ISKU Mesin Gerinda Tangan 850W Dan 500W Angle Grinder Multifunction/Hand Grinding Machine Angle Grinder 850W",
+      "platform": "shopee",
+      "shop_name": null,
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 499000,
+      "discount_price": 240900,
+      "discount_percentage": 52,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/c1f1f9e2.jpg?v=1797535034",
+      "published_at": "2026-12-17T19:17:14.573+00:00",
+      "expires_at": "2026-12-24T19:13:53.71+00:00",
+      "promo_url": "https://spillpromo.id/promo/isku-mesin-gerinda-tangan-850w-angle-grinder-multifunction-0421d653"
+    },
+    {
+      "short_id": "daa844fd",
+      "slug": "jual-hijab-segi-empat-paris-jadul-varisha-by-hijabiid-series-warna-terlaris-keki-daa844fd",
+      "title": "Jual Hijab Segi Empat Paris Jadul Varisha By Hijabiid Series Warna Terlaris Kekinian Soft Colour",
+      "platform": "shopee",
+      "shop_name": "Produk Hijabiid",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 13997,
+      "discount_price": 10500,
+      "discount_percentage": 25,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/daa844fd.jpg?v=1797521357",
+      "published_at": "2026-12-17T15:29:16.38+00:00",
+      "expires_at": "2026-12-24T15:29:13.4+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-hijab-segi-empat-paris-jadul-varisha-by-hijabiid-series-warna-terlaris-keki-daa844fd"
+    },
+    {
+      "short_id": "5f58fe79",
+      "slug": "dear-me-beauty-serum-lip-tint-5f58fe79",
+      "title": "Jual Dear Me Beauty Serum Lip Tint",
+      "platform": "shopee",
+      "shop_name": "Toko Online Dear Me Beauty Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 12450,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/79ce6213.jpg?v=1797513494",
+      "published_at": "2026-12-17T13:18:14.361+00:00",
+      "expires_at": "2026-12-24T13:18:12.256+00:00",
+      "promo_url": "https://spillpromo.id/promo/dear-me-beauty-serum-lip-tint-5f58fe79"
+    },
+    {
+      "short_id": "9c774f7c",
+      "slug": "jual-l-oreal-paris-elseve-extraordinary-oil-gold-hair-treatment-serum-30ml-rambu-9c774f7c",
+      "title": "Jual L'Oreal Paris Elseve Extraordinary Oil Gold Hair Treatment Serum 30ml - Rambut Halus Berkilau dalam Satu Pemakaian - dari Bunga Istimewa Omega 3 - Perawatan Rambut Vitamin Rambut 30ml Hair oil",
+      "platform": "shopee",
+      "shop_name": "Toko Online L'Oreal Paris Indonesia Official Shop - Produk Resmi Terlengkap & Harga Terbaru Desember 2026",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 31540,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/f861d01a.jpg?v=1797513441",
+      "published_at": "2026-12-17T13:17:21.392+00:00",
+      "expires_at": "2026-12-24T13:17:18.076+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-l-oreal-paris-elseve-extraordinary-oil-gold-hair-treatment-serum-30ml-rambu-9c774f7c"
+    },
+    {
+      "short_id": "86da5bb1",
+      "slug": "jual-inez-color-contour-plus-eyeshadow-collection-new-case-86da5bb1",
+      "title": "Jual Inez Color Contour Plus Eyeshadow Collection (New Case)",
+      "platform": "shopee",
+      "shop_name": "Toko Online Inez Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 37908,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/86da5bb1.jpg?v=1797513424",
+      "published_at": "2026-12-17T13:17:04.233+00:00",
+      "expires_at": "2026-12-24T13:16:59.389+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-inez-color-contour-plus-eyeshadow-collection-new-case-86da5bb1"
+    },
+    {
+      "short_id": "1a65c9ce",
+      "slug": "isku-spray-gun-cat-listrik-400w-nozzle-tembaga-1000ml-1a65c9ce",
+      "title": "ISKU Spray Gun Cat Listrik 400W kaleng semprot cat Nozzle Tembaga Murni 360°Berputar 1000mL Kapasitas besar 3 Ukuran Nozzle (1.0/1.8/2.5mm) Anti Tumpah Tahan bocor - Terlaris 2026 (Garansi 1 Tahun)",
+      "platform": "shopee",
+      "shop_name": null,
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 665000,
+      "discount_price": 368000,
+      "discount_percentage": 45,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/290a9efa.jpg?v=1797513387",
+      "published_at": "2026-12-17T13:16:27.56+00:00",
+      "expires_at": "2026-12-24T13:16:21.021+00:00",
+      "promo_url": "https://spillpromo.id/promo/isku-spray-gun-cat-listrik-400w-nozzle-tembaga-1000ml-1a65c9ce"
+    },
+    {
+      "short_id": "fd6812c9",
+      "slug": "jual-bpom-dazzle-me-lock-pop-duo-mascara-series-volumax-ing-and-longlash-ting-ma-fd6812c9",
+      "title": "Jual [BPOM] DAZZLE ME Lock & Pop! Duo Mascara Series VoluMAX-ing and LongLASH-ting Mascara Smudgeproof Transferproof Waterproof Maskara Longlasting Tahan Lama 24 Jam Hasil Akhir Lentik",
+      "platform": "shopee",
+      "shop_name": "Toko Online DAZZLE ME Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 29120,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/0bb0c896.jpg?v=1797513224",
+      "published_at": "2026-12-17T13:13:44.305+00:00",
+      "expires_at": "2026-12-24T13:13:43.525+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-bpom-dazzle-me-lock-pop-duo-mascara-series-volumax-ing-and-longlash-ting-ma-fd6812c9"
+    },
+    {
+      "short_id": "649c29e8",
+      "slug": "jual-morris-parfum-cowok-lifestyle-edition-100ml-parfum-pria-maskulin-elegan-649c29e8",
+      "title": "Jual Morris Parfum Cowok Lifestyle Edition 100ml | Parfum Pria Maskulin & Elegan",
+      "platform": "shopee",
+      "shop_name": "Toko Online Morris Parfume Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 22100,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ffd4ff71.jpg?v=1797513146",
+      "published_at": "2026-12-17T13:12:26.296+00:00",
+      "expires_at": "2026-12-24T13:12:25.827+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-morris-parfum-cowok-lifestyle-edition-100ml-parfum-pria-maskulin-elegan-649c29e8"
+    },
+    {
+      "short_id": "fe8e4a88",
+      "slug": "jual-omg-favourite-bundle-duo-power-cover-foundation-bedak-padat-fe8e4a88",
+      "title": "Jual OMG FAVOURITE BUNDLE! Duo Power Cover (Foundation + Bedak Padat)",
+      "platform": "shopee",
+      "shop_name": "Toko Online OMG Beauty Official Shop",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 143200,
+      "discount_price": 33680,
+      "discount_percentage": 76,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/30ec114f.jpg?v=1797512969",
+      "published_at": "2026-12-17T13:09:29.261+00:00",
+      "expires_at": "2026-12-24T13:09:29.031+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-omg-favourite-bundle-duo-power-cover-foundation-bedak-padat-fe8e4a88"
+    },
+    {
+      "short_id": "ffd86708",
+      "slug": "jual-o-two-o-5d-waterproof-mascara-long-lasting-mascara-eyelash-curle-2-pcs-set-ffd86708",
+      "title": "Jual O.TWO.O 5D Waterproof Mascara Long Lasting Mascara + Eyelash Curle 2 Pcs Set Eye Makeup",
+      "platform": "shopee",
+      "shop_name": "Toko Online O.TWO.O Official Shop",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
       "original_price": 150000,
-      "discount_price": 75000,
-      "discount_percentage": 50,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/77ea0680.jpg?v=1797444742",
-      "published_at": "2026-12-16T18:12:19.095+00:00",
-      "expires_at": "2026-12-23T18:11:29.228+00:00",
-      "promo_url": "https://spillpromo.id/promo/beeme-nourishing-balm-skincare-ibu-dan-anak-77ea0680"
+      "discount_price": 42500,
+      "discount_percentage": 72,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/ffd86708.jpg?v=1797512732",
+      "published_at": "2026-12-17T13:05:32.233+00:00",
+      "expires_at": "2026-12-24T13:05:31.177+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-o-two-o-5d-waterproof-mascara-long-lasting-mascara-eyelash-curle-2-pcs-set-ffd86708"
     },
     {
-      "short_id": "7030eb81",
-      "slug": "orkids-kaos-anak-laki-laki-baju-distro-atasan-anak-cowok-lengan-pendek-yeez-bw-7030eb81",
-      "title": "Orkids Kaos Anak Laki-Laki Baju Distro Atasan Anak Cowok Lengan Pendek Yeez Bw",
+      "short_id": "a5a0215f",
+      "slug": "nivea-body-serum-extra-white-70ml-180ml-a5a0215f",
+      "title": "Jual NIVEA Body Serum Extra White 70ml - 180ml | TnT Beauty Shop",
       "platform": "shopee",
-      "shop_name": "Toko Online Orkids Official Shop",
+      "shop_name": "Produk TnT Beauty Shop",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 175000,
-      "discount_price": 17999,
-      "discount_percentage": 90,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/7030eb81.jpg?v=1797444721",
-      "published_at": "2026-12-16T18:12:01.099+00:00",
-      "expires_at": "2026-12-23T18:11:28.657+00:00",
-      "promo_url": "https://spillpromo.id/promo/orkids-kaos-anak-laki-laki-baju-distro-atasan-anak-cowok-lengan-pendek-yeez-bw-7030eb81"
+      "original_price": 59000,
+      "discount_price": 17615,
+      "discount_percentage": 70,
+      "image_url": null,
+      "published_at": "2026-12-17T12:12:07.398+00:00",
+      "expires_at": "2026-12-24T12:12:05.582+00:00",
+      "promo_url": "https://spillpromo.id/promo/nivea-body-serum-extra-white-70ml-180ml-a5a0215f"
     },
     {
-      "short_id": "35beab18",
-      "slug": "produk-terlaris-putri-anti-hairfall-hair-tonic-450ml-anti-rambut-rontok-hair-los-35beab18",
-      "title": "[PRODUK TERLARIS] Putri Anti Hairfall Hair Tonic 450mL | Anti Rambut Rontok, Hair Loss | Tonik Rambut Wangi Tahan Lama & Rambut Badai | Dengan Ekstrak Ginseng | Tonik Memperkuat Akar Rambut",
+      "short_id": "87d55db9",
+      "slug": "emina-sun-battle-cica-acne-fighter-spf-50-pa-sunscreen-30ml-87d55db9",
+      "title": "Emina Sun Battle Cica acne fighter SPF 50 PA++++ Sunscreen 30ml",
       "platform": "shopee",
-      "shop_name": "Toko Online Putri Official Shop",
+      "shop_name": "Produk WONDERCOZ",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 74500,
-      "discount_price": 23250,
-      "discount_percentage": 69,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/35beab18.jpg?v=1797444702",
-      "published_at": "2026-12-16T18:11:42.675+00:00",
-      "expires_at": "2026-12-23T18:11:28.004+00:00",
-      "promo_url": "https://spillpromo.id/promo/produk-terlaris-putri-anti-hairfall-hair-tonic-450ml-anti-rambut-rontok-hair-los-35beab18"
+      "original_price": 62000,
+      "discount_price": 10000,
+      "discount_percentage": 84,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/87d55db9.jpg?v=1797509249",
+      "published_at": "2026-12-17T12:07:25.334+00:00",
+      "expires_at": "2026-12-24T12:07:24.949+00:00",
+      "promo_url": "https://spillpromo.id/promo/emina-sun-battle-cica-acne-fighter-spf-50-pa-sunscreen-30ml-87d55db9"
     },
     {
-      "short_id": "01ee2bf7",
-      "slug": "lightplus-by-wardah-lightening-powder-foundation-light-feel-12g-two-way-cake-ful-01ee2bf7",
-      "title": "Lightplus by Wardah Lightening Powder Foundation Light Feel 12g Two Way Cake Full Size & Refill - Bedak Padat 2in1 Ringan Matte dengan Niacinamide Powder Compact Powder untuk Skin Cerah Blur",
+      "short_id": "e76a6cf0",
+      "slug": "jual-vaya-3-pcs-celana-dalam-wanita-art-15232-e76a6cf0",
+      "title": "Vaya ( 3 PCS ) Celana Dalam Wanita Art 15232",
       "platform": "shopee",
-      "shop_name": "Toko Online Lightplus Official Store",
+      "shop_name": null,
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 75850,
-      "discount_price": 25600,
+      "original_price": 120000,
+      "discount_price": 45000,
+      "discount_percentage": 63,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/6127b643.jpg?v=1797507947",
+      "published_at": "2026-12-17T11:45:47.045+00:00",
+      "expires_at": "2026-12-24T11:44:21.096+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-vaya-3-pcs-celana-dalam-wanita-art-15232-e76a6cf0"
+    },
+    {
+      "short_id": "d0502895",
+      "slug": "vaya-bra-menyusui-tanpa-kawat-ada-busa-bahan-rajut-kait-3-size-besar-art-065-d0502895",
+      "title": "Vaya Bra Menyusui Tanpa Kawat Ada Busa Bahan Rajut Kait 3 Size Besar Art 065",
+      "platform": "shopee",
+      "shop_name": null,
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 120000,
+      "discount_price": 47000,
+      "discount_percentage": 61,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/d0502895.jpg?v=1797507888",
+      "published_at": "2026-12-17T11:44:48.634+00:00",
+      "expires_at": "2026-12-24T11:44:11.295+00:00",
+      "promo_url": "https://spillpromo.id/promo/vaya-bra-menyusui-tanpa-kawat-ada-busa-bahan-rajut-kait-3-size-besar-art-065-d0502895"
+    },
+    {
+      "short_id": "384eb5ca",
+      "slug": "vaya-5533-bralette-premium-kancing-bukaan-depan-tanpa-kawat-busa-tipis-cup-b-c-384eb5ca",
+      "title": "Vaya 5533 Bralette Premium Kancing Bukaan Depan Tanpa Kawat Busa Tipis Cup B - C",
+      "platform": "shopee",
+      "shop_name": null,
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 120000,
+      "discount_price": 47000,
+      "discount_percentage": 61,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/384eb5ca.jpg?v=1797507850",
+      "published_at": "2026-12-17T11:44:09.989+00:00",
+      "expires_at": "2026-12-24T11:44:08.195+00:00",
+      "promo_url": "https://spillpromo.id/promo/vaya-5533-bralette-premium-kancing-bukaan-depan-tanpa-kawat-busa-tipis-cup-b-c-384eb5ca"
+    },
+    {
+      "short_id": "030150f7",
+      "slug": "jual-aerostreet-37-44-motion-putih-abu-muda-abu-muda-sepatu-unisex-sneakers-spor-030150f7",
+      "title": "Jual Aerostreet 37–44 Motion Putih/Abu Muda/Abu Muda Sepatu Unisex Sneakers Sporty Casual Knit Upper Breathable Ringan",
+      "platform": "shopee",
+      "shop_name": "Toko Online AEROSTREET Official Shop - Produk Resmi Terlengkap & Harga Terbaru Desember 2026",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": null,
+      "discount_price": 123919,
+      "discount_percentage": null,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/030150f7.jpg?v=1797507224",
+      "published_at": "2026-12-17T11:33:44.016+00:00",
+      "expires_at": "2026-12-24T11:33:27.564+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-aerostreet-37-44-motion-putih-abu-muda-abu-muda-sepatu-unisex-sneakers-spor-030150f7"
+    },
+    {
+      "short_id": "a6434860",
+      "slug": "jual-makarizo-hair-scentsations-parfum-rambut-100ml-a6434860",
+      "title": "Jual Makarizo Hair Scentsations Parfum Rambut - 100ml",
+      "platform": "shopee",
+      "shop_name": "Produk Beauty Corner",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 23600,
+      "discount_price": 14065,
+      "discount_percentage": 40,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/a6434860.jpg?v=1797507205",
+      "published_at": "2026-12-17T11:33:25.238+00:00",
+      "expires_at": "2026-12-24T11:31:27.354+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-makarizo-hair-scentsations-parfum-rambut-100ml-a6434860"
+    },
+    {
+      "short_id": "8f0ab4ef",
+      "slug": "jual-eatkit-lunch-box-900ml-2-susun-set-kotak-bekal-makan-siang-microwaveable-bp-8f0ab4ef",
+      "title": "Jual Eatkit Lunch Box 900ml 2 Susun Set Kotak Bekal Makan Siang Microwaveable BPA Free Sendok Garpu",
+      "platform": "shopee",
+      "shop_name": "Toko Online eatkit Authorized Store Surabaya",
+      "category": {
+        "slug": "lainnya",
+        "name": "Lainnya"
+      },
+      "original_price": 72000,
+      "discount_price": 24196,
       "discount_percentage": 66,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/01ee2bf7.jpg?v=1797444684",
-      "published_at": "2026-12-16T18:11:23.852+00:00",
-      "expires_at": "2026-12-23T18:11:21.479+00:00",
-      "promo_url": "https://spillpromo.id/promo/lightplus-by-wardah-lightening-powder-foundation-light-feel-12g-two-way-cake-ful-01ee2bf7"
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/8f67067d.jpg?v=1797507182",
+      "published_at": "2026-12-17T11:33:02.073+00:00",
+      "expires_at": "2026-12-24T11:31:19.038+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-eatkit-lunch-box-900ml-2-susun-set-kotak-bekal-makan-siang-microwaveable-bp-8f0ab4ef"
     },
     {
-      "short_id": "2f488e2d",
-      "slug": "pura-himalayan-salt-pepper-125gr-garam-himalaya-garam-organik-garam-natural-gara-2f488e2d",
-      "title": "Pura Himalayan Salt Pepper (125gr) - Garam Himalaya - Garam Organik - Garam Natural - Garam Tanpa Rafinasi - Garam Sehat - Garam Murni - Garam Rendah Natrium",
+      "short_id": "28c4b1dd",
+      "slug": "jual-palten-perfume-vibora-30-ml-28c4b1dd",
+      "title": "Jual PALTEN PERFUME VIBORA 30 ml",
       "platform": "shopee",
-      "shop_name": "Toko Online Pura The Purest Official Shop",
+      "shop_name": "Produk PALTEN MART",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": 69000,
-      "discount_price": 16000,
-      "discount_percentage": 77,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/2f488e2d.jpg?v=1797444267",
-      "published_at": "2026-12-16T18:04:27.054+00:00",
-      "expires_at": "2026-12-23T18:03:23.665+00:00",
-      "promo_url": "https://spillpromo.id/promo/pura-himalayan-salt-pepper-125gr-garam-himalaya-garam-organik-garam-natural-gara-2f488e2d"
+      "original_price": 199000,
+      "discount_price": 9950,
+      "discount_percentage": 95,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/28c4b1dd.jpg?v=1797507145",
+      "published_at": "2026-12-17T11:32:25.221+00:00",
+      "expires_at": "2026-12-24T11:31:18.259+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-palten-perfume-vibora-30-ml-28c4b1dd"
     },
     {
-      "short_id": "e05448eb",
-      "slug": "celana-basic-cutbray-pants-sleting-wanita-katun-premium-e05448eb",
-      "title": "CELANA BASIC CUTBRAY PANTS SLETING WANITA KATUN PREMIUM",
+      "short_id": "b8a7e396",
+      "slug": "jual-angola-tempat-sampah-gantung-tempel-multifungsi-e104-e105-tong-sampah-dapur-b8a7e396",
+      "title": "Jual ANGOLA Tempat Sampah Gantung/Tempel Multifungsi E104-E105 Tong Sampah Dapur Toilet / Trash Bin",
       "platform": "shopee",
-      "shop_name": "Produk Hans denim",
+      "shop_name": "Toko Online Angolala Official Store",
       "category": {
         "slug": "lainnya",
         "name": "Lainnya"
       },
-      "original_price": null,
-      "discount_price": 17325,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/e05448eb.jpg?v=1797444245",
-      "published_at": "2026-12-16T18:04:04.69+00:00",
-      "expires_at": "2026-12-23T18:03:23.134+00:00",
-      "promo_url": "https://spillpromo.id/promo/celana-basic-cutbray-pants-sleting-wanita-katun-premium-e05448eb"
-    },
-    {
-      "short_id": "3f80e007",
-      "slug": "jual-amaterasun-acne-sunscreen-spf-40-pa-real-spf-certified-sunscreen-jerawat-un-3f80e007",
-      "title": "AMATERASUN Acne Sunscreen SPF 40 PA++++ [REAL SPF Certified] - Sunscreen Jerawat Untuk Oily Acne Sensitive Skin, Matte Finish, AcneBarrier, Non Comedogenic, Lightweight",
-      "platform": "shopee",
-      "shop_name": "Toko Online Amaterasun Official Store",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 53000,
-      "discount_price": 19000,
-      "discount_percentage": 64,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/69a00edc.jpg?v=1797444225",
-      "published_at": "2026-12-16T18:03:42.54+00:00",
-      "expires_at": "2026-12-23T18:03:23.023+00:00",
-      "promo_url": "https://spillpromo.id/promo/jual-amaterasun-acne-sunscreen-spf-40-pa-real-spf-certified-sunscreen-jerawat-un-3f80e007"
-    },
-    {
-      "short_id": "6d5da6e4",
-      "slug": "unikleen-bed-room-spray-scandalous-pengharum-ruangan-anti-bakteri-pewangi-sofa-k-6d5da6e4",
-      "title": "unikleen Bed & Room Spray Scandalous - Pengharum Ruangan Anti Bakteri, Pewangi Sofa & Kasur, Linen Spray Tahan Lama 250ml",
-      "platform": "shopee",
-      "shop_name": "Produk Unikleen.shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": null,
-      "discount_price": 11750,
-      "discount_percentage": null,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/6d5da6e4.jpg?v=1797444204",
-      "published_at": "2026-12-16T18:03:23.723+00:00",
-      "expires_at": "2026-12-23T18:03:22.979+00:00",
-      "promo_url": "https://spillpromo.id/promo/unikleen-bed-room-spray-scandalous-pengharum-ruangan-anti-bakteri-pewangi-sofa-k-6d5da6e4"
-    },
-    {
-      "short_id": "0488ce04",
-      "slug": "buttered-almond-soap-bar-moisturizing-and-exfoliating-sabun-mandi-batang-0488ce04",
-      "title": "Buttered Almond Soap Bar Moisturizing and Exfoliating Sabun Mandi Batang",
-      "platform": "shopee",
-      "shop_name": "Toko Online Buttered Official Shop",
-      "category": {
-        "slug": "lainnya",
-        "name": "Lainnya"
-      },
-      "original_price": 45000,
-      "discount_price": 17000,
-      "discount_percentage": 62,
-      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/0488ce04.jpg?v=1797444141",
-      "published_at": "2026-12-16T18:02:20.728+00:00",
-      "expires_at": "2026-12-23T18:01:57.198+00:00",
-      "promo_url": "https://spillpromo.id/promo/buttered-almond-soap-bar-moisturizing-and-exfoliating-sabun-mandi-batang-0488ce04"
+      "original_price": 70000,
+      "discount_price": 31920,
+      "discount_percentage": 54,
+      "image_url": "https://db.sopian.id/storage/v1/object/public/deal-images/cards/01595b89.jpg?v=1797507127",
+      "published_at": "2026-12-17T11:32:07.147+00:00",
+      "expires_at": "2026-12-24T11:31:18.148+00:00",
+      "promo_url": "https://spillpromo.id/promo/jual-angola-tempat-sampah-gantung-tempel-multifungsi-e104-e105-tong-sampah-dapur-b8a7e396"
     }
   ]
 }
