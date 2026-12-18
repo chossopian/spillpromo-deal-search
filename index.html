@@ -1,67 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cari Deal SpillPromo — Diskon Asli, Harga Jujur</title>
-<meta name="description" content="Cari deal SpillPromo yang masih aktif berdasarkan produk dan budget kamu. Harga coret, harga diskon, dan link beli langsung.">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="top">
-  <h1>Cari Deal SpillPromo</h1>
-  <p class="tagline">Ketik produknya, atur budgetnya, ketemu diskonnya.</p>
-  <p class="data-note" id="data-note">Memuat data deal&hellip;</p>
-</header>
-
-<main>
-  <form id="search-form" class="panel" autocomplete="off">
-    <label for="q">Cari produk</label>
-    <input id="q" name="q" type="search" value="sunscreen"
-      placeholder="Contoh: headset, sunscreen, kalung" aria-label="Cari produk">
-
-    <label for="budget">Budget maksimal (Rp)</label>
-    <input id="budget" name="budget" type="number" min="0" step="1000"
-      placeholder="Contoh: 200000" aria-label="Budget maksimal dalam rupiah">
-
-    <label for="sort">Urutkan</label>
-    <select id="sort" name="sort" aria-label="Urutkan hasil">
-      <option value="discount">Diskon terbesar</option>
-      <option value="price-asc">Harga termurah</option>
-      <option value="price-desc">Harga termahal</option>
-    </select>
-
-    <div class="actions">
-      <button type="submit" class="btn-primary">Cari Deal</button>
-      <button type="button" id="reset" class="btn-ghost">Reset</button>
-    </div>
-  </form>
-
-  <p id="result-count" class="count" aria-live="polite"></p>
-
-  <!-- Error state: shown only when the deal data fails to load -->
-  <section id="error-state" class="panel error" hidden>
-    <h2>Data deal gagal dimuat</h2>
-    <p id="error-message">Tidak bisa membaca data deal. Periksa koneksi, lalu coba lagi.</p>
-    <button type="button" id="retry" class="btn-primary">Coba Lagi</button>
-  </section>
-
-  <!-- Empty state: shown when filters match nothing -->
-  <section id="empty-state" class="panel" hidden>
-    <h2>Tidak ada deal yang cocok</h2>
-    <p>Coba kata kunci lain atau naikkan budget kamu.</p>
-    <button type="button" id="empty-reset" class="btn-primary">Reset Pencarian</button>
-  </section>
-
-  <section id="results" class="grid" aria-live="polite"></section>
-</main>
-
-<footer>
-  <p>Deal asli dari SpillPromo (spillpromo.id). Harga bisa berubah, cek halaman produk sebelum beli.</p>
-  <p>Proyek Merry Shipmas 2026 &middot; Open Build &middot; <span id="version">v2</span></p>
-</footer>
-
-<script src="search.js"></script>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cari deal SpillPromo yang masih aktif berdasarkan produk dan budget kamu. Harga coret, harga diskon, dan link beli langsung.">
+    <title>SpillPromo Deal Finder</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:,">
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">SpillPromo &middot; Deal Finder</p>
+      <h1>Cari deal yang masih worth it.</h1>
+      <p class="lede">Ketik produknya, atur budget kamu, lalu bandingkan harga coret dan harga diskon sebelum beli. Deal yang tampil berasal dari data snapshot SpillPromo.</p>
+    </header>
+    <main>
+      <form id="search-form" class="card search" role="search">
+        <label>
+          <span>Cari produk</span>
+          <input id="q" name="q" type="search" placeholder="Contoh: sunscreen, toner, kalung" autocomplete="off">
+        </label>
+        <label>
+          <span>Budget maks (Rp)</span>
+          <input id="budget" name="budget" type="number" min="0" step="1000" inputmode="numeric" placeholder="Contoh: 100000">
+        </label>
+        <label>
+          <span>Urutkan</span>
+          <select id="sort" name="sort">
+            <option value="discount" selected>Diskon terbesar</option>
+            <option value="price-asc">Harga termurah</option>
+            <option value="price-desc">Harga termahal</option>
+          </select>
+        </label>
+        <button id="reset" type="button">Reset</button>
+      </form>
+      <p id="result-count" class="count" aria-live="polite"></p>
+      <section id="results" class="grid" aria-live="polite"></section>
+      <div id="empty-state" class="empty" hidden>
+        <p>Belum ada deal yang cocok. Coba kata kunci lain atau naikkan budget kamu.</p>
+        <button id="empty-reset" type="button">Reset pencarian</button>
+      </div>
+      <div id="error-state" class="error" hidden>
+        <p id="error-message">Tidak bisa membaca data deal.</p>
+        <button id="retry" type="button">Coba lagi</button>
+      </div>
+      <p id="data-note" class="note">Memuat data deal&hellip;</p>
+      <section id="compare-panel" class="compare-panel" aria-label="Perbandingan deal" hidden>
+        <div class="compare-panel-head">
+          <h2>Bandingkan deal</h2>
+          <button id="compare-close" type="button">Tutup</button>
+        </div>
+        <div id="compare-grid" class="compare-grid"></div>
+      </section>
+    </main>
+    <aside id="compare-bar" class="compare-bar" aria-label="Deal yang dipilih untuk dibandingkan" hidden>
+      <span id="compare-summary">0 deal dipilih</span>
+      <span id="compare-notice" class="compare-notice" role="status" aria-live="polite"></span>
+      <button id="compare-open" type="button" disabled>Bandingkan</button>
+    </aside>
+    <footer class="site-footer">
+      <p>Deal asli dari SpillPromo (spillpromo.id). Harga bisa berubah, cek halaman produk sebelum beli.</p>
+      <p>Proyek Merry Shipmas 2026 &middot; Open Build &middot; <span id="version">v2</span></p>
+    </footer>
+    <script src="search.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>

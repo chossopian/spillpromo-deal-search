@@ -1,92 +1,84 @@
-/* Pure search / filter / sort logic for the SpillPromo deal finder.
-   No DOM, no network, no credentials. Shared by the browser (app.js)
-   and the offline tests (tests/test-search.js). */
+/* Pure search helpers for the SpillPromo deal finder.
+   No DOM, no network, no credentials. Covered by tests/test-search.js.
+   Shared by the browser (app.js) and the offline tests. */
 (function (root) {
   "use strict";
 
-  function norm(s) {
-    return (s || "").toString().toLowerCase().trim();
+  function normalise(value) {
+    return String(value == null ? "" : value).toLowerCase().trim();
   }
-
-  // A deal matches when every word of the query appears in the title,
-  // platform, shop name or category name.
-  function matchesQuery(deal, query) {
-    var q = norm(query);
-    if (!q) return true;
-    var hay = [deal.title, deal.platform, deal.shop_name,
-      deal.category && deal.category.name, deal.category && deal.category.slug]
-      .filter(Boolean).join(" ").toLowerCase();
-    return q.split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+  function words(q) {
+    return normalise(q).split(/\s+/).filter(Boolean);
   }
-
-  function matchesBudget(deal, maxBudget) {
-    if (maxBudget === null || maxBudget === undefined || maxBudget === "") return true;
-    var b = Number(maxBudget);
-    if (!isFinite(b) || b < 0) return true; // invalid budget = no filter
-    var price = Number(deal.discount_price);
-    if (!isFinite(price)) return false;
-    return price <= b;
-  }
-
-  function filterDeals(deals, query, maxBudget) {
-    return (deals || []).filter(function (d) {
-      return matchesQuery(d, query) && matchesBudget(d, maxBudget);
+  function filterDeals(deals, q, budget) {
+    var queryWords = words(q);
+    var max = budget == null || budget === "" || Number.isNaN(Number(budget)) || Number(budget) < 0
+      ? null
+      : Number(budget);
+    return deals.filter(function (d) {
+      if (max != null && (d.discount_price == null || d.discount_price > max)) return false;
+      if (!queryWords.length) return true;
+      // v2 scope: match title, platform, shop name and category name/slug.
+      var hay = [d.title, d.platform, d.shop_name,
+        d.category && d.category.name, d.category && d.category.slug]
+        .filter(Boolean).join(" ").toLowerCase();
+      return queryWords.every(function (w) { return hay.includes(w); });
     });
   }
-
-  // sort: "discount" = biggest % off first, "price-asc" = cheapest first,
-  // "price-desc" = most expensive first. Missing values sink to the end.
-  function sortDeals(deals, sort) {
-    var list = (deals || []).slice();
-    function num(v) {
-      if (v === null || v === undefined || v === "") return null;
-      var n = Number(v); return isFinite(n) ? n : null;
-    }
-    // Missing values always sink to the end, in both directions.
-    function cmp(a, b, desc) {
-      var an = num(a), bn = num(b);
-      if (an === null && bn === null) return 0;
-      if (an === null) return 1;
-      if (bn === null) return -1;
-      return desc ? bn - an : an - bn;
-    }
-    if (sort === "price-asc") {
-      list.sort(function (a, b) { return cmp(a.discount_price, b.discount_price, false); });
-    } else if (sort === "price-desc") {
-      list.sort(function (a, b) { return cmp(a.discount_price, b.discount_price, true); });
-    } else { // "discount" default
-      list.sort(function (a, b) { return cmp(a.discount_percentage, b.discount_percentage, true); });
+  function sortDeals(deals, mode) {
+    var list = deals.slice();
+    if (mode === "price-asc") {
+      list.sort(function (a, b) { return (a.discount_price ?? Infinity) - (b.discount_price ?? Infinity); });
+    } else if (mode === "price-desc") {
+      list.sort(function (a, b) { return (b.discount_price ?? -Infinity) - (a.discount_price ?? -Infinity); });
+    } else {
+      list.sort(function (a, b) { return (b.discount_percentage || 0) - (a.discount_percentage || 0); });
     }
     return list;
   }
-
-  // A discount of 90% or more is extreme enough to deserve a visible
-  // sanity flag on the card: the list price may be inflated, so the
-  // user is warned to check the real price in the store. The numbers
-  // themselves are never altered.
-  var EXTREME_DISCOUNT_THRESHOLD = 90;
-  function isExtremeDiscount(deal) {
-    var n = Number(deal && deal.discount_percentage);
-    return isFinite(n) && n >= EXTREME_DISCOUNT_THRESHOLD;
-  }
-
   function formatRupiah(n) {
-    if (n === null || n === undefined || n === "") return "-";
-    var v = Number(n);
-    if (!isFinite(v)) return "-";
-    return "Rp" + Math.round(v).toLocaleString("id-ID");
+    if (n == null || Number.isNaN(Number(n))) return "-";
+    return "Rp" + Math.round(Number(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
   }
-
-  function dealLink(deal) {
-    return "https://spillpromo.id/go/" + deal.short_id;
+  function dealLink(d) {
+    return "https://spillpromo.id/go/" + d.short_id;
   }
-
-  var api = { matchesQuery: matchesQuery, matchesBudget: matchesBudget,
-    filterDeals: filterDeals, sortDeals: sortDeals,
-    formatRupiah: formatRupiah, dealLink: dealLink,
+  function isExtremeDiscount(d) {
+    return d && d.discount_percentage != null && d.discount_percentage >= 90;
+  }
+  function parseCompareIds(rawQuery, deals) {
+    var ids = [];
+    try {
+      var params = new URLSearchParams(rawQuery || "");
+      var raw = params.get("compare") || "";
+      ids = raw.split(",").map(function (part) { return part.trim(); }).filter(Boolean);
+    } catch (e) {
+      ids = [];
+    }
+    var known = new Set(deals.map(function (d) { return String(d.short_id); }));
+    var unique = [];
+    ids.forEach(function (id) {
+      if (unique.indexOf(id) === -1) unique.push(id);
+    });
+    // Review fix (Wowo): drop unknown IDs before capping at 3, so an
+    // unknown ID early in the list cannot eat a real deal's slot.
+    return unique.filter(function (id) { return known.has(id); }).slice(0, 3);
+  }
+  function compareQuery(ids) {
+    return ids.length ? "?compare=" + ids.join(",") : "";
+  }
+  var api = {
+    filterDeals: filterDeals,
+    sortDeals: sortDeals,
+    formatRupiah: formatRupiah,
+    dealLink: dealLink,
     isExtremeDiscount: isExtremeDiscount,
-    EXTREME_DISCOUNT_THRESHOLD: EXTREME_DISCOUNT_THRESHOLD };
-
+    parseCompareIds: parseCompareIds,
+    compareQuery: compareQuery,
+  };
+  // Review fix (Wowo): Shelled's version assigned straight to window,
+  // which throws under Node and breaks tests/test-search.js. Restore
+  // the v2 dual-environment export.
   if (typeof module !== "undefined" && module.exports) {
     module.exports = api;
   } else {
